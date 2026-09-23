@@ -1,0 +1,1528 @@
+{
+  "version": 3,
+  "presentation": "Lecture 4",
+  "slideDict": {
+    "new_slide": "root",
+    "about_me": "about_me",
+    "recursion_1": "recursion_1",
+    "recutsion_2": "recursion_2",
+    "merge_sort": "merge_sort",
+    "merge_sort_python": "merge_sort_python",
+    "steel_rods": "steel_rods",
+    "steel_rod_2": "steel_rod_2",
+    "steel_rod_3": "steel_rod_3",
+    "steel_rod_4": "steel_rod_4",
+    "currying": "currying",
+    "functions_central_object": "functions_central_object",
+    "higher_order_functinos": "higher_order_functions",
+    "map": "map",
+    "filter": "filter",
+    "zip_and_zipWith": "zip_and_zipWith",
+    "fold": "fold"
+  },
+  "tree": {
+    "type": "child",
+    "name": "root",
+    "id": "new_slide",
+    "enabled": "enabled",
+    "merged": false,
+    "children": [
+      {
+        "type": "child",
+        "name": "about me",
+        "id": "about_me",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [],
+        "keywords": [
+          "Please raise your hand and interrupt with questions I think there is value in the Socratic method Engage actively, instead of passively listening If you 100% know the answer to a question I am asking, do not answer. I am more interested in uncertain guesses",
+          "about me"
+        ],
+        "eventId": "9",
+        "originalParams": {}
+      },
+      {
+        "type": "show",
+        "id": "recursion_again___functions_as_central_objects___map__fold__et_al____hoogle",
+        "enabled": "enabled",
+        "name": "recursion again • functions as central objects • map, fold, et al. • hoogle",
+        "merged": false,
+        "keywords": [
+          "recursion again • functions as central objects • map, fold, et al. • hoogle"
+        ],
+        "eventId": "1"
+      },
+      {
+        "type": "child",
+        "name": "recursion 1",
+        "id": "recursion_1",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "for_every_number_in_the_list__put_its_absolute_value",
+            "enabled": "enabled",
+            "name": "for every number in the list, put its absolute value",
+            "merged": false,
+            "keywords": [
+              "for every number in the list, put its absolute value"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "How_do_you_implement_it_in_Haskell_",
+            "enabled": "enabled",
+            "name": "How do you implement it in Haskell?",
+            "merged": false,
+            "keywords": [
+              "How do you implement it in Haskell?"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "allPos_____Ord_a__Num_a______a______a__allPos_________allPos__x_xs____f_x____allPos_xs__where_f_x___x___0____1_x___otherwise___x",
+            "enabled": "enabled",
+            "name": "allPos :: (Ord a, Num a) => [a] -> [a] allPos [] = [] allPos (x:xs) = f x : (allPos xs) where f x | x < 0 = -1*x | otherwise = x",
+            "merged": false,
+            "keywords": [
+              "allPos :: (Ord a, Num a) => [a] -> [a] allPos [] = [] allPos (x:xs) = f x : (allPos xs) where f x | x < 0 = -1*x | otherwise = x"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Group_1",
+            "enabled": "enabled",
+            "name": "allPos [] = [] allPos (x:xs) = abs x : (allPos xs)",
+            "merged": false,
+            "keywords": [
+              "allPos [] = [] allPos (x:xs) = abs x : (allPos xs)",
+              "ghci> :t abs abs :: Num a => a -> a",
+              "or"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "Group_12",
+            "enabled": "enabled",
+            "name": "allPos = map abs",
+            "merged": false,
+            "keywords": [
+              "or",
+              "allPos = map abs"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "Group_13",
+            "enabled": "enabled",
+            "name": "I’ll explain this later",
+            "merged": false,
+            "keywords": [
+              "I’ll explain this later"
+            ],
+            "eventId": "7"
+          },
+          {
+            "type": "show",
+            "id": "Recursion___iteration_Loops___particular_recursive_functions_But_there_is_more_to_recursive_functions",
+            "enabled": "enabled",
+            "name": "Recursion = iteration Loops = particular recursive functions But there is more to recursive functions",
+            "merged": false,
+            "keywords": [
+              "Recursion = iteration Loops = particular recursive functions But there is more to recursive functions"
+            ],
+            "eventId": "6"
+          }
+        ],
+        "keywords": [
+          "How to implement this in your favourite language?",
+          "[2,3,-1,3,-5,-2,1,9,5,-7]",
+          "[2,3,1,3,5,2,1,9,5,7]",
+          "recursion 1"
+        ],
+        "eventId": "2",
+        "originalParams": {
+          "for_every_number_in_the_list__put_its_absolute_value": {
+            "opacity": 1
+          },
+          "How_do_you_implement_it_in_Haskell_": {
+            "opacity": 1
+          },
+          "allPos_____Ord_a__Num_a______a______a__allPos_________allPos__x_xs____f_x____allPos_xs__where_f_x___x___0____1_x___otherwise___x": {
+            "opacity": 1
+          },
+          "Group_1": {
+            "opacity": 1
+          },
+          "Group_12": {
+            "opacity": 1
+          },
+          "Recursion___iteration_Loops___particular_recursive_functions_But_there_is_more_to_recursive_functions": {
+            "opacity": 1
+          },
+          "Group_13": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "recursion 2",
+        "id": "recutsion_2",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_1",
+            "enabled": "enabled",
+            "name": "data List = Cons Int List | Nil xs :: List xs = Cons 5 (Cons 4 Nil) len :: List -> Int len Nil = 0 len (Cons _ ls) = 1 + len ls",
+            "merged": false,
+            "keywords": [
+              "e.g.",
+              "data List = Cons Int List | Nil xs :: List xs = Cons 5 (Cons 4 Nil) len :: List -> Int len Nil = 0 len (Cons _ ls) = 1 + len ls"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_12",
+            "enabled": "enabled",
+            "name": "data BTree = Node String BTree BTree | Empty size :: BTree -> Int size Empty = 0 size (Node _ left right) = 1 + size left + size right",
+            "merged": false,
+            "keywords": [
+              "or",
+              "data BTree = Node String BTree BTree | Empty size :: BTree -> Int size Empty = 0 size (Node _ left right) = 1 + size left + size right"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "nontrivial_data_structures_are_defined_recursively__unfolding_them_requires_recursive_functions",
+            "enabled": "enabled",
+            "name": "nontrivial data structures are defined recursively, unfolding them requires recursive functions",
+            "merged": false,
+            "keywords": [
+              "nontrivial data structures are defined recursively, unfolding them requires recursive functions"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Group_13",
+            "enabled": "enabled",
+            "name": "Then, there is recursion that is used in divide & conquer",
+            "merged": false,
+            "keywords": [
+              "Then, there is recursion that is used in divide & conquer",
+              "prototypical example is merge sort"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "child",
+            "name": "merge sort",
+            "id": "merge_sort",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "Group_1",
+                "enabled": "enabled",
+                "name": "[30,25,67,99,8] and [16,28,63,12,20]",
+                "merged": false,
+                "keywords": [
+                  "cut it in half",
+                  "[30,25,67,99,8] and [16,28,63,12,20]"
+                ],
+                "eventId": "1"
+              },
+              {
+                "type": "show",
+                "id": "Group_12",
+                "enabled": "enabled",
+                "name": "[8,25,30,67,99] and [12,16,20,28,63]",
+                "merged": false,
+                "keywords": [
+                  "sort halves (recursively)",
+                  "[8,25,30,67,99] and [12,16,20,28,63]"
+                ],
+                "eventId": "2"
+              },
+              {
+                "type": "show",
+                "id": "Group_13",
+                "enabled": "enabled",
+                "name": "[8, 12, 16, 20, 25, 28, 30, 63, 67, 99]",
+                "merged": false,
+                "keywords": [
+                  "[8,25,30,67,99] and [12,16,20,28,63]",
+                  "merge the halves",
+                  "[8, 12, 16, 20, 25, 28, 30, 63, 67, 99]"
+                ],
+                "eventId": "3"
+              },
+              {
+                "type": "child",
+                "name": "merge sort python",
+                "id": "merge_sort_python",
+                "enabled": "enabled",
+                "merged": false,
+                "children": [],
+                "keywords": [
+                  "Code snippet main",
+                  "base case",
+                  "divide A into two halves",
+                  "sort the two halves",
+                  "finally merge them together",
+                  "Code snippet merge",
+                  "Interleave elements of halves in order to put them in A",
+                  "Put the remaining elements of halves back in A",
+                  "Three indices are used: i ranges over positions of A, j1 over positions h1, and j2 over positions of h2.",
+                  "We go through h1 and h2, each time copying into A the next smallest element until j1 reaches the end of h1, or j2 reaches the end of h2",
+                  "merge sort python"
+                ],
+                "eventId": "4",
+                "originalParams": {}
+              },
+              {
+                "type": "show",
+                "id": "Let_us_implement_it_in_Haskell__where_it_is_more_natural_",
+                "enabled": "enabled",
+                "name": "Let us implement it in Haskell (where it is more natural)",
+                "merged": false,
+                "keywords": [
+                  "Let us implement it in Haskell (where it is more natural)"
+                ],
+                "eventId": "5"
+              },
+              {
+                "type": "show",
+                "id": "Group_14",
+                "enabled": "enabled",
+                "name": "what is the type?",
+                "merged": false,
+                "keywords": [
+                  "merge ::",
+                  "what is the type?"
+                ],
+                "eventId": "6"
+              },
+              {
+                "type": "show",
+                "id": "_Int______Int______Int_",
+                "enabled": "enabled",
+                "name": "[Int] -> [Int] -> [Int]",
+                "merged": false,
+                "keywords": [
+                  "[Int] -> [Int] -> [Int]"
+                ],
+                "eventId": "7"
+              },
+              {
+                "type": "show",
+                "id": "merge____ys__",
+                "enabled": "enabled",
+                "name": "merge [] ys =",
+                "merged": false,
+                "keywords": [
+                  "merge [] ys ="
+                ],
+                "eventId": "8"
+              },
+              {
+                "type": "show",
+                "id": "Text",
+                "enabled": "enabled",
+                "name": "ys",
+                "merged": false,
+                "keywords": [
+                  "ys"
+                ],
+                "eventId": "9"
+              },
+              {
+                "type": "show",
+                "id": "Text2",
+                "enabled": "enabled",
+                "name": "merge xs [] =",
+                "merged": false,
+                "keywords": [
+                  "merge xs [] ="
+                ],
+                "eventId": "10"
+              },
+              {
+                "type": "show",
+                "id": "Text3",
+                "enabled": "enabled",
+                "name": "xs",
+                "merged": false,
+                "keywords": [
+                  "xs"
+                ],
+                "eventId": "11"
+              },
+              {
+                "type": "show",
+                "id": "merge__x_xs___y_ys____if_x___y_then",
+                "enabled": "enabled",
+                "name": "merge (x:xs) (y:ys) = if x < y then",
+                "merged": false,
+                "keywords": [
+                  "merge (x:xs) (y:ys) = if x < y then"
+                ],
+                "eventId": "12"
+              },
+              {
+                "type": "show",
+                "id": "Text4",
+                "enabled": "enabled",
+                "name": "x : (merge xs (y:ys))",
+                "merged": false,
+                "keywords": [
+                  "x : (merge xs (y:ys))"
+                ],
+                "eventId": "13"
+              },
+              {
+                "type": "show",
+                "id": "Text5",
+                "enabled": "enabled",
+                "name": "else",
+                "merged": false,
+                "keywords": [
+                  "else"
+                ],
+                "eventId": "14"
+              },
+              {
+                "type": "show",
+                "id": "y____merge__x_xs__ys_",
+                "enabled": "enabled",
+                "name": "y : (merge (x:xs) ys)",
+                "merged": false,
+                "keywords": [
+                  "y : (merge (x:xs) ys)"
+                ],
+                "eventId": "15"
+              },
+              {
+                "type": "show",
+                "id": "mergeSort___",
+                "enabled": "enabled",
+                "name": "mergeSort ::",
+                "merged": false,
+                "keywords": [
+                  "mergeSort ::"
+                ],
+                "eventId": "16"
+              },
+              {
+                "type": "show",
+                "id": "Text6",
+                "enabled": "enabled",
+                "name": "[Int] -> [Int]",
+                "merged": false,
+                "keywords": [
+                  "[Int] -> [Int]"
+                ],
+                "eventId": "19"
+              },
+              {
+                "type": "show",
+                "id": "Text7",
+                "enabled": "enabled",
+                "name": "mergeSort [] = [] mergeSort [x] = [x] mergeSort xs =",
+                "merged": false,
+                "keywords": [
+                  "mergeSort [] = [] mergeSort [x] = [x] mergeSort xs ="
+                ],
+                "eventId": "17"
+              },
+              {
+                "type": "show",
+                "id": "merge__mergeSort__take_half_xs____mergeSort__drop_half_xs___where_half____length_xs___div__2",
+                "enabled": "enabled",
+                "name": "merge (mergeSort (take half xs)) (mergeSort (drop half xs)) where half = (length xs) `div` 2",
+                "merged": false,
+                "keywords": [
+                  "merge (mergeSort (take half xs)) (mergeSort (drop half xs)) where half = (length xs) `div` 2"
+                ],
+                "eventId": "18"
+              }
+            ],
+            "keywords": [
+              "To sort array A=[30, 25, 67, 99, 8, 16, 28, 63, 12, 20]",
+              "merge sort"
+            ],
+            "eventId": "5",
+            "originalParams": {
+              "Group_1": {
+                "opacity": 1
+              },
+              "Group_12": {
+                "opacity": 1
+              },
+              "Group_13": {
+                "opacity": 1
+              },
+              "Let_us_implement_it_in_Haskell__where_it_is_more_natural_": {
+                "opacity": 1
+              },
+              "Group_14": {
+                "opacity": 1
+              },
+              "_Int______Int______Int_": {
+                "opacity": 1
+              },
+              "merge____ys__": {
+                "opacity": 1
+              },
+              "Text": {
+                "opacity": 1
+              },
+              "Text2": {
+                "opacity": 1
+              },
+              "Text3": {
+                "opacity": 1
+              },
+              "merge__x_xs___y_ys____if_x___y_then": {
+                "opacity": 1
+              },
+              "Text4": {
+                "opacity": 1
+              },
+              "Text5": {
+                "opacity": 1
+              },
+              "y____merge__x_xs__ys_": {
+                "opacity": 1
+              },
+              "mergeSort___": {
+                "opacity": 1
+              },
+              "Text7": {
+                "opacity": 1
+              },
+              "merge__mergeSort__take_half_xs____mergeSort__drop_half_xs___where_half____length_xs___div__2": {
+                "opacity": 1
+              },
+              "Text6": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "show",
+            "id": "Let_us_look_at_another_divide___conquer_example_where_recursion_has_conceptual_importance",
+            "enabled": "enabled",
+            "name": "Let us look at another divide & conquer example where recursion has conceptual importance",
+            "merged": false,
+            "keywords": [
+              "Let us look at another divide & conquer example where recursion has conceptual importance"
+            ],
+            "eventId": "6"
+          }
+        ],
+        "keywords": [
+          "First, there is structural recursion",
+          "recursion 2"
+        ],
+        "eventId": "3",
+        "originalParams": {
+          "Group_1": {
+            "opacity": 1
+          },
+          "Group_12": {
+            "opacity": 1
+          },
+          "nontrivial_data_structures_are_defined_recursively__unfolding_them_requires_recursive_functions": {
+            "opacity": 1
+          },
+          "Group_13": {
+            "opacity": 1
+          },
+          "Let_us_look_at_another_divide___conquer_example_where_recursion_has_conceptual_importance": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "steel rods",
+        "id": "steel_rods",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_1",
+            "enabled": "enabled",
+            "name": "We assume that we know, for the price in dollars Sterling Enterprises can sell a rod of length",
+            "merged": false,
+            "keywords": [
+              "We assume that we know, for the price in dollars Sterling Enterprises can sell a rod of length"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_2",
+            "enabled": "enabled",
+            "name": "We can write in haskell then (p !! i) is the price a rod of length i.",
+            "merged": false,
+            "keywords": [
+              "We can write in haskell then (p !! i) is the price a rod of length i.",
+              "ps :: [Int] ps = [1,5,8,9,10,17,17,20,24,30]"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Given_a_rod_of_length_n__how_to_cut_it_so_as_to_maximise_profits_",
+            "enabled": "enabled",
+            "name": "Given a rod of length n, how to cut it so as to maximise profits?",
+            "merged": false,
+            "keywords": [
+              "Given a rod of length n, how to cut it so as to maximise profits?"
+            ],
+            "eventId": "3"
+          }
+        ],
+        "keywords": [
+          "(from Cormen, Leiserson, Rivest, Stein)",
+          "Sterling Enterprises buys long steel rods and cuts them into shorter rods, which it then sells. Each cut is free. The management of Sterling Enterprises wants to know the best way to cut up the rods.",
+          "steel rods"
+        ],
+        "eventId": "4",
+        "originalParams": {
+          "Group_1": {
+            "opacity": 1
+          },
+          "Group_2": {
+            "opacity": 1
+          },
+          "Given_a_rod_of_length_n__how_to_cut_it_so_as_to_maximise_profits_": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "steel rod 2",
+        "id": "steel_rod_2",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [],
+        "keywords": [
+          "steel rod 2"
+        ],
+        "eventId": "5",
+        "originalParams": {}
+      },
+      {
+        "type": "child",
+        "name": "steel rod 3",
+        "id": "steel_rod_3",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [],
+        "keywords": [
+          "How to solve this? Write a solution in words, pseudo code, your favourite language, or Haskell",
+          "7 mins.",
+          "steel rod 3"
+        ],
+        "eventId": "6",
+        "originalParams": {}
+      },
+      {
+        "type": "child",
+        "name": "steel rod 4",
+        "id": "steel_rod_4",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "hide",
+            "id": "Can_you_explain_",
+            "enabled": "enabled",
+            "name": "Can you explain?",
+            "merged": false,
+            "keywords": [
+              "Can you explain?"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_1",
+            "enabled": "enabled",
+            "name": "the choice we have for first cut: i=3 means we make the first cut 3 inches",
+            "merged": false,
+            "keywords": [
+              "the choice we have for first cut: i=3 means we make the first cut 3 inches"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Group_12",
+            "enabled": "enabled",
+            "name": "in which case, we get this many dollars, by selling this cut",
+            "merged": false,
+            "keywords": [
+              "in which case, we get this many dollars, by selling this cut"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Group_13",
+            "enabled": "enabled",
+            "name": "+ whatever we can make most by selling the remaining rod:",
+            "merged": false,
+            "keywords": [
+              "+ whatever we can make most by selling the remaining rod:",
+              "bestCut ps (n-i)"
+            ],
+            "eventId": "4"
+          }
+        ],
+        "keywords": [
+          "ps :: [Int] ps = [1,5,8,9,10,17,17,20,24,30] bestCut :: [Int] -> Int -> Int bestCut _ 0 = 0 bestCut ps n = maximum [ps !! (i-1) + bestCut ps (n-i) | i <- [1..n]]",
+          "Can you explain?",
+          "steel rod 4"
+        ],
+        "eventId": "7",
+        "originalParams": {
+          "Can_you_explain_": {
+            "opacity": 1
+          },
+          "Group_1": {
+            "opacity": 1
+          },
+          "Group_12": {
+            "opacity": 1
+          },
+          "Group_13": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "currying",
+        "id": "currying",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "__is_a_function_that_takes_two_ints_as_arguments__and_returns_an_int",
+            "enabled": "enabled",
+            "name": "+ is a function that takes two ints as arguments, and returns an int",
+            "merged": false,
+            "keywords": [
+              "+ is a function that takes two ints as arguments, and returns an int"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_1",
+            "enabled": "enabled",
+            "name": "(+) :: Int -> (Int -> Int)",
+            "merged": false,
+            "keywords": [
+              "it’s the same as",
+              "(+) :: Int -> (Int -> Int)"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Group_2",
+            "enabled": "enabled",
+            "name": "it’s a function that takes an int and returns a function that takes an int and returns an int",
+            "merged": false,
+            "keywords": [
+              "it’s a function that takes an int and returns a function that takes an int and returns an int"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Group_12",
+            "enabled": "enabled",
+            "name": "ghci> f 3 5 ghci> f 7 9 ghci> :t f f :: Integer -> Integer ghci>",
+            "merged": false,
+            "keywords": [
+              "Indeed, we can do this:",
+              "f = (+) 2",
+              "and",
+              "ghci> f 3 5 ghci> f 7 9 ghci> :t f f :: Integer -> Integer ghci>"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "Group_13",
+            "enabled": "enabled",
+            "name": "What is the type of:",
+            "merged": false,
+            "keywords": [
+              "What is the type of:",
+              "add (x,y) = x+y"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "add_____Int__Int_____Int",
+            "enabled": "enabled",
+            "name": "add :: (Int, Int) -> Int",
+            "merged": false,
+            "keywords": [
+              "add :: (Int, Int) -> Int"
+            ],
+            "eventId": "6"
+          },
+          {
+            "type": "show",
+            "id": "Group_14",
+            "enabled": "enabled",
+            "name": "ghci> add (2,3) 5 ghci> add 2 3 <interactive>:91:1: error: [GHC-39999]",
+            "merged": false,
+            "keywords": [
+              "ghci> add (2,3) 5 ghci> add 2 3 <interactive>:91:1: error: [GHC-39999]"
+            ],
+            "eventId": "7"
+          },
+          {
+            "type": "show",
+            "id": "Can_we_do_g___add_2__",
+            "enabled": "enabled",
+            "name": "Can we do g = add 2 ?",
+            "merged": false,
+            "keywords": [
+              "Can we do g = add 2 ?"
+            ],
+            "eventId": "8"
+          },
+          {
+            "type": "show",
+            "id": "No__the_difference_is_that_____is_Curried__while_add_is_not_",
+            "enabled": "enabled",
+            "name": "No: the difference is that (+) is Curried, while add is not.",
+            "merged": false,
+            "keywords": [
+              "No: the difference is that (+) is Curried, while add is not."
+            ],
+            "eventId": "9"
+          },
+          {
+            "type": "show",
+            "id": "Group_15",
+            "enabled": "enabled",
+            "name": "Haskell B. Curry (1900-1982)",
+            "merged": false,
+            "keywords": [
+              "Haskell B. Curry (1900-1982)"
+            ],
+            "eventId": "10"
+          },
+          {
+            "type": "show",
+            "id": "Group_16",
+            "enabled": "enabled",
+            "name": "The idea is that instead of having: function taking k parameters of type and returns a value of type t",
+            "merged": false,
+            "keywords": [
+              "The idea is that instead of having: function taking k parameters of type and returns a value of type t"
+            ],
+            "eventId": "11"
+          },
+          {
+            "type": "show",
+            "id": "Group_17",
+            "enabled": "enabled",
+            "name": "It is more robust to have a function that takes a parameter of type and returns a function",
+            "merged": false,
+            "keywords": [
+              "It is more robust to have a function that takes a parameter of type and returns a function"
+            ],
+            "eventId": "12"
+          },
+          {
+            "type": "show",
+            "id": "Group_18",
+            "enabled": "enabled",
+            "name": "which takes a parameter of",
+            "merged": false,
+            "keywords": [
+              "which takes a parameter of",
+              "type"
+            ],
+            "eventId": "13"
+          },
+          {
+            "type": "show",
+            "id": "____which_returns_a_value_of_type_t",
+            "enabled": "enabled",
+            "name": "... which returns a value of type t",
+            "merged": false,
+            "keywords": [
+              "... which returns a value of type t"
+            ],
+            "eventId": "14"
+          },
+          {
+            "type": "show",
+            "id": "_t_1_t_2__ldots__t_k___rightarrow_t",
+            "enabled": "enabled",
+            "name": "(t_1,t_2,\\ldots, t_k) \\rightarrow t",
+            "merged": false,
+            "keywords": [
+              "(t_1,t_2,\\ldots, t_k) \\rightarrow t"
+            ],
+            "eventId": "15"
+          },
+          {
+            "type": "show",
+            "id": "t_1__rightarrow_t_2__rightarrow____rightarrow_t_k",
+            "enabled": "enabled",
+            "name": "t_1 \\rightarrow t_2 \\rightarrow ⋯ \\rightarrow t_k \\rightarrow t",
+            "merged": false,
+            "keywords": [
+              "t_1 \\rightarrow t_2 \\rightarrow ⋯ \\rightarrow t_k \\rightarrow t"
+            ],
+            "eventId": "16"
+          },
+          {
+            "type": "show",
+            "id": "t_1__rightarrow__t_2__rightarrow______rightarrow__t_k__rightarrow_t___cdots_",
+            "enabled": "enabled",
+            "name": "t_1 \\rightarrow (t_2 \\rightarrow ( ⋯ \\rightarrow (t_k \\rightarrow t )\\cdots)",
+            "merged": false,
+            "keywords": [
+              "t_1 \\rightarrow (t_2 \\rightarrow ( ⋯ \\rightarrow (t_k \\rightarrow t )\\cdots)"
+            ],
+            "eventId": "17"
+          }
+        ],
+        "keywords": [
+          "What does this mean?",
+          "(+) :: Int -> Int -> Int",
+          "currying"
+        ],
+        "eventId": "8",
+        "originalParams": {
+          "__is_a_function_that_takes_two_ints_as_arguments__and_returns_an_int": {
+            "opacity": 1
+          },
+          "Group_1": {
+            "opacity": 1
+          },
+          "Group_2": {
+            "opacity": 1
+          },
+          "Group_12": {
+            "opacity": 1
+          },
+          "Group_13": {
+            "opacity": 1
+          },
+          "add_____Int__Int_____Int": {
+            "opacity": 1
+          },
+          "Group_14": {
+            "opacity": 1
+          },
+          "Can_we_do_g___add_2__": {
+            "opacity": 1
+          },
+          "No__the_difference_is_that_____is_Curried__while_add_is_not_": {
+            "opacity": 1
+          },
+          "Group_15": {
+            "opacity": 1
+          },
+          "Group_16": {
+            "opacity": 1
+          },
+          "Group_17": {
+            "opacity": 1
+          },
+          "Group_18": {
+            "opacity": 1
+          },
+          "____which_returns_a_value_of_type_t": {
+            "opacity": 1
+          },
+          "_t_1_t_2__ldots__t_k___rightarrow_t": {
+            "opacity": 1
+          },
+          "t_1__rightarrow_t_2__rightarrow____rightarrow_t_k": {
+            "opacity": 1
+          },
+          "t_1__rightarrow__t_2__rightarrow______rightarrow__t_k__rightarrow_t___cdots_": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "functions central object",
+        "id": "functions_central_object",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_1",
+            "enabled": "enabled",
+            "name": "A function can be passed as a parameter to another function",
+            "merged": false,
+            "keywords": [
+              "A function can be passed as a parameter to another function",
+              "higher-order functions"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "twice_____t____t_____t____t_twice_f_x___f__f_x_",
+            "enabled": "enabled",
+            "name": "twice :: (t -> t) -> t -> t twice f x = f (f x)",
+            "merged": false,
+            "keywords": [
+              "twice :: (t -> t) -> t -> t twice f x = f (f x)"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Group_12",
+            "enabled": "enabled",
+            "name": "ghci> twice (+3) 2 8 ghci>",
+            "merged": false,
+            "keywords": [
+              "ghci> twice (+3) 2 8 ghci>"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "A_function_can_return_another_function",
+            "enabled": "enabled",
+            "name": "A function can return another function",
+            "merged": false,
+            "keywords": [
+              "A function can return another function"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "Vector_23",
+            "enabled": "enabled",
+            "name": "Vector 23",
+            "merged": false,
+            "keywords": [
+              "Vector 23"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "Anonymous_functions__or___expressions",
+            "enabled": "enabled",
+            "name": "Anonymous functions, or λ-expressions",
+            "merged": false,
+            "keywords": [
+              "Anonymous functions, or λ-expressions"
+            ],
+            "eventId": "6"
+          },
+          {
+            "type": "show",
+            "id": "_x_y____x_y",
+            "enabled": "enabled",
+            "name": "\\x y -> x+y",
+            "merged": false,
+            "keywords": [
+              "\\x y -> x+y"
+            ],
+            "eventId": "7"
+          },
+          {
+            "type": "show",
+            "id": "Group_13",
+            "enabled": "enabled",
+            "name": "an expression whose value is a function, which takes two parameters x,y, and returns their sum.",
+            "merged": false,
+            "keywords": [
+              "an expression whose value is a function, which takes two parameters x,y, and returns their sum."
+            ],
+            "eventId": "8"
+          },
+          {
+            "type": "show",
+            "id": "Group_2",
+            "enabled": "enabled",
+            "name": "f = \\x y -> x+y",
+            "merged": false,
+            "keywords": [
+              "f = \\x y -> x+y",
+              "is the same as",
+              "f x y = x+y"
+            ],
+            "eventId": "9"
+          },
+          {
+            "type": "show",
+            "id": "Group_14",
+            "enabled": "enabled",
+            "name": "ghci> f = pass [1,2,3] ghci> f [5,4,3] [1,2,3,5,4,3]",
+            "merged": false,
+            "keywords": [
+              "another example",
+              "pass :: [a] -> [a] -> [a] pass xs = \\ys -> xs ++ ys",
+              "ghci> f = pass [1,2,3] ghci> f [5,4,3] [1,2,3,5,4,3]"
+            ],
+            "eventId": "10"
+          }
+        ],
+        "keywords": [
+          "Functions are the central object in functional programming languages",
+          "functions central object"
+        ],
+        "eventId": "10",
+        "originalParams": {
+          "Group_1": {
+            "opacity": 1
+          },
+          "twice_____t____t_____t____t_twice_f_x___f__f_x_": {
+            "opacity": 1
+          },
+          "Group_12": {
+            "opacity": 1
+          },
+          "A_function_can_return_another_function": {
+            "opacity": 1
+          },
+          "Vector_23": {
+            "opacity": 1
+          },
+          "Anonymous_functions__or___expressions": {
+            "opacity": 1
+          },
+          "_x_y____x_y": {
+            "opacity": 1
+          },
+          "Group_13": {
+            "opacity": 1
+          },
+          "Group_2": {
+            "opacity": 1
+          },
+          "Group_14": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "higher order functions",
+        "id": "higher_order_functinos",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "We_will_guess_their_definition_from_their_code",
+            "enabled": "enabled",
+            "name": "We will guess their definition from their code",
+            "merged": false,
+            "keywords": [
+              "We will guess their definition from their code"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "child",
+            "name": "map",
+            "id": "map",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "Group_1",
+                "enabled": "enabled",
+                "name": "ghci> map (+5) [1..10] [6,7,8,9,10,11,12,13,14,15] ghci>",
+                "merged": false,
+                "keywords": [
+                  "ghci> map (+5) [1..10] [6,7,8,9,10,11,12,13,14,15] ghci>"
+                ],
+                "eventId": "1"
+              },
+              {
+                "type": "show",
+                "id": "map_f_xs____f_x___x____xs_",
+                "enabled": "enabled",
+                "name": "map f xs = [f x | x <- xs]",
+                "merged": false,
+                "keywords": [
+                  "map f xs = [f x | x <- xs]"
+                ],
+                "eventId": "2"
+              },
+              {
+                "type": "show",
+                "id": "Group_12",
+                "enabled": "enabled",
+                "name": "I’ll explain this later",
+                "merged": false,
+                "keywords": [
+                  "or",
+                  "allPos = map abs",
+                  "I’ll explain this later"
+                ],
+                "eventId": "3"
+              }
+            ],
+            "keywords": [
+              "Map",
+              "map :: (a -> b) -> [a] -> [b]",
+              "map"
+            ],
+            "eventId": "2",
+            "originalParams": {
+              "Group_1": {
+                "opacity": 1
+              },
+              "map_f_xs____f_x___x____xs_": {
+                "opacity": 1
+              },
+              "Group_12": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "child",
+            "name": "filter",
+            "id": "filter",
+            "enabled": "enabled",
+            "merged": true,
+            "children": [
+              {
+                "type": "show",
+                "id": "Group_1",
+                "enabled": "enabled",
+                "name": "ghci> filter odd [1..10] [1,3,5,7,9] ghci>",
+                "merged": false,
+                "keywords": [
+                  "ghci> filter odd [1..10] [1,3,5,7,9] ghci>"
+                ],
+                "eventId": "1"
+              },
+              {
+                "type": "show",
+                "id": "filter_f_xs____x___x____xs__f_x_",
+                "enabled": "enabled",
+                "name": "filter f xs = [x | x <- xs, f x]",
+                "merged": false,
+                "keywords": [
+                  "filter f xs = [x | x <- xs, f x]"
+                ],
+                "eventId": "2"
+              }
+            ],
+            "keywords": [
+              "Filter",
+              "filter :: (a -> Bool) -> [a] -> [a]",
+              "filter"
+            ],
+            "eventId": "3",
+            "originalParams": {
+              "Group_1": {
+                "opacity": 1
+              },
+              "filter_f_xs____x___x____xs__f_x_": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "child",
+            "name": "zip and zipWith",
+            "id": "zip_and_zipWith",
+            "enabled": "enabled",
+            "merged": true,
+            "children": [
+              {
+                "type": "show",
+                "id": "Group_2",
+                "enabled": "enabled",
+                "name": "ghci> zip [1..5] [6..10] [(1,6),(2,7),(3,8),(4,9),(5,10)] ghci>",
+                "merged": false,
+                "keywords": [
+                  "ghci> zip [1..5] [6..10] [(1,6),(2,7),(3,8),(4,9),(5,10)] ghci>"
+                ],
+                "eventId": "1"
+              },
+              {
+                "type": "show",
+                "id": "zip___________zip___________zip__x_xs___y_ys_____x_y____zip_xs_ys",
+                "enabled": "enabled",
+                "name": "zip [] _ = [] zip _ [] = [] zip (x:xs) (y:ys) = (x,y) : zip xs ys",
+                "merged": false,
+                "keywords": [
+                  "zip [] _ = [] zip _ [] = [] zip (x:xs) (y:ys) = (x,y) : zip xs ys"
+                ],
+                "eventId": "2"
+              },
+              {
+                "type": "show",
+                "id": "Group_22",
+                "enabled": "enabled",
+                "name": "zip xs ys = [(x,y) | x <- xs, y <- ys]",
+                "merged": false,
+                "keywords": [
+                  "zip xs ys = [(x,y) | x <- xs, y <- ys]",
+                  "Is this implementation also OK?"
+                ],
+                "eventId": "3"
+              },
+              {
+                "type": "show",
+                "id": "Vector_25",
+                "enabled": "enabled",
+                "name": "Vector 25",
+                "merged": false,
+                "keywords": [
+                  "Vector 25"
+                ],
+                "eventId": "4"
+              },
+              {
+                "type": "show",
+                "id": "Group_3",
+                "enabled": "enabled",
+                "name": "zipWith :: (a -> b -> c) -> [a] -> [b] -> [c]",
+                "merged": false,
+                "keywords": [
+                  "zipWith",
+                  "zipWith :: (a -> b -> c) -> [a] -> [b] -> [c]"
+                ],
+                "eventId": "5"
+              },
+              {
+                "type": "show",
+                "id": "Group_23",
+                "enabled": "enabled",
+                "name": "ghci> zipWith (++) [\"abc\", \"def\"] [\"xyz\", \"123\"] [\"abcxyz\",\"def123\"] ghci>",
+                "merged": false,
+                "keywords": [
+                  "ghci> zipWith (++) [\"abc\", \"def\"] [\"xyz\", \"123\"] [\"abcxyz\",\"def123\"] ghci>"
+                ],
+                "eventId": "6"
+              },
+              {
+                "type": "show",
+                "id": "zipWith_____________zipWith_____________zipWith_f__x_xs___y_ys____f_x_y___zipWith_f_xs_ys",
+                "enabled": "enabled",
+                "name": "zipWith _ _ [] = [] zipWith _ [] _ = [] zipWith f (x:xs) (y:ys) = f x y : zipWith f xs ys",
+                "merged": false,
+                "keywords": [
+                  "zipWith _ _ [] = [] zipWith _ [] _ = [] zipWith f (x:xs) (y:ys) = f x y : zipWith f xs ys"
+                ],
+                "eventId": "7"
+              }
+            ],
+            "keywords": [
+              "zip",
+              "zip :: [a] -> [b] -> [(a, b)]",
+              "zip and zipWith"
+            ],
+            "eventId": "4",
+            "originalParams": {
+              "Group_2": {
+                "opacity": 1
+              },
+              "zip___________zip___________zip__x_xs___y_ys_____x_y____zip_xs_ys": {
+                "opacity": 1
+              },
+              "Group_22": {
+                "opacity": 1
+              },
+              "Vector_25": {
+                "opacity": 1
+              },
+              "Group_3": {
+                "opacity": 1
+              },
+              "Group_23": {
+                "opacity": 1
+              },
+              "zipWith_____________zipWith_____________zipWith_f__x_xs___y_ys____f_x_y___zipWith_f_xs_ys": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "child",
+            "name": "fold",
+            "id": "fold",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "sum___foldl_____0_product___foldl_____1",
+                "enabled": "enabled",
+                "name": "sum = foldl (+) 0 product = foldl (*) 1",
+                "merged": false,
+                "keywords": [
+                  "sum = foldl (+) 0 product = foldl (*) 1"
+                ],
+                "eventId": "1"
+              },
+              {
+                "type": "show",
+                "id": "fold___y______y_fold_f_y__x_xs____fold_f__f_y_x__xs",
+                "enabled": "enabled",
+                "name": "fold _ y [] = y fold f y (x:xs) = fold f (f y x) xs",
+                "merged": false,
+                "keywords": [
+                  "fold _ y [] = y fold f y (x:xs) = fold f (f y x) xs"
+                ],
+                "eventId": "2"
+              },
+              {
+                "type": "show",
+                "id": "In_a_way__this_function_captures_recursion",
+                "enabled": "enabled",
+                "name": "In a way, this function captures recursion",
+                "merged": false,
+                "keywords": [
+                  "In a way, this function captures recursion"
+                ],
+                "eventId": "3"
+              },
+              {
+                "type": "show",
+                "id": "Group_2",
+                "enabled": "enabled",
+                "name": "foldr :: (a -> b -> b) -> b -> [a] -> b",
+                "merged": false,
+                "keywords": [
+                  "There is also a right version",
+                  "foldr :: (a -> b -> b) -> b -> [a] -> b"
+                ],
+                "eventId": "4"
+              },
+              {
+                "type": "show",
+                "id": "maximum____Ord_a_____a_____a_maximum__x____x_maximum__x_xs___",
+                "enabled": "enabled",
+                "name": "maximum :: Ord a => [a] -> a maximum [x] = x maximum (x:xs) =",
+                "merged": false,
+                "keywords": [
+                  "maximum :: Ord a => [a] -> a maximum [x] = x maximum (x:xs) ="
+                ],
+                "eventId": "5"
+              },
+              {
+                "type": "show",
+                "id": "foldl_max_x_xs",
+                "enabled": "enabled",
+                "name": "foldl max x xs",
+                "merged": false,
+                "keywords": [
+                  "foldl max x xs"
+                ],
+                "eventId": "6"
+              }
+            ],
+            "keywords": [
+              "fold",
+              "foldl :: (b -> a -> b) -> b -> [a] -> b"
+            ],
+            "eventId": "5",
+            "originalParams": {
+              "sum___foldl_____0_product___foldl_____1": {
+                "opacity": 1
+              },
+              "fold___y______y_fold_f_y__x_xs____fold_f__f_y_x__xs": {
+                "opacity": 1
+              },
+              "In_a_way__this_function_captures_recursion": {
+                "opacity": 1
+              },
+              "Group_2": {
+                "opacity": 1
+              },
+              "maximum____Ord_a_____a_____a_maximum__x____x_maximum__x_xs___": {
+                "opacity": 1
+              },
+              "foldl_max_x_xs": {
+                "opacity": 1
+              }
+            }
+          }
+        ],
+        "keywords": [
+          "There are some extremely important higher-order functions. You should internalise them, because many programming tasks are just applications and compositions of these functions They are crucial for reading Haskell code They are defined in other languages.",
+          "higher order functions"
+        ],
+        "eventId": "11",
+        "originalParams": {
+          "We_will_guess_their_definition_from_their_code": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "show",
+        "id": "Thank_you_",
+        "enabled": "enabled",
+        "name": "Thank you!",
+        "merged": false,
+        "keywords": [
+          "Thank you!"
+        ],
+        "eventId": "12"
+      }
+    ],
+    "keywords": [
+      "Lecture 4",
+      "Sorting • Running Time • Complexity",
+      "ECS713P: Functional Programming",
+      "Edon Kelmendi e.kelmendi@qmul.ac.uk",
+      "root"
+    ],
+    "eventId": "root",
+    "originalParams": {
+      "recursion_again___functions_as_central_objects___map__fold__et_al____hoogle": {
+        "opacity": 1
+      },
+      "Thank_you_": {
+        "opacity": 1
+      }
+    }
+  },
+  "treeTimeLine": [],
+  "chronicleTimeLine": []
+}

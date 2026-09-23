@@ -1,0 +1,1760 @@
+{
+  "version": 3,
+  "presentation": "Lecture 6",
+  "slideDict": {
+    "new_slide": "root",
+    "impure_effects": "impure_effects",
+    "IO_type_function": "IO_type_function",
+    "unit_type_functions": "unit_type_functions",
+    "pure_impure": "pure_impure",
+    "mixing_pure_and_impure": "mixing_pure_and_impure",
+    "fmap_example": "fmap_example",
+    "do_notation": "do_notation",
+    "do_notation_2": "do_notation_2",
+    "exercise": "exercise",
+    "exercise_2": "exercise_2",
+    "parallelism": "parallelism_and_concurrency",
+    "parallel_1": "parallel_1",
+    "parallel_2": "parallel_2",
+    "overhead": "overhead",
+    "concurrency": "concurrency",
+    "MVar_functions": "MVar_functions",
+    "concurrency_example": "concurrency_example",
+    "process_def": "process_def",
+    "example_run": "example_run"
+  },
+  "tree": {
+    "type": "child",
+    "name": "root",
+    "id": "new_slide",
+    "enabled": "enabled",
+    "merged": false,
+    "children": [
+      {
+        "type": "child",
+        "name": "impure effects",
+        "id": "impure_effects",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_1",
+            "enabled": "enabled",
+            "name": "a=f(5) g() b=f(5)",
+            "merged": false,
+            "keywords": [
+              "and the code",
+              "a=f(5) g() b=f(5)"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Is_a__b__",
+            "enabled": "enabled",
+            "name": "Is a==b ?",
+            "merged": false,
+            "keywords": [
+              "Is a==b ?"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Group_12",
+            "enabled": "enabled",
+            "name": "def f(x): return(x+1)",
+            "merged": false,
+            "keywords": [
+              "depends, maybe",
+              "def f(x): return(x+1)"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Group_13",
+            "enabled": "enabled",
+            "name": "def f(x): y = int(input()) return(x+y)",
+            "merged": false,
+            "keywords": [
+              "or maybe",
+              "def f(x): y = int(input()) return(x+y)"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "Group_14",
+            "enabled": "enabled",
+            "name": "def f(x): return(C-x)",
+            "merged": false,
+            "keywords": [
+              "or maybe",
+              "def g(): C+=1",
+              "def f(x): return(C-x)"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "Group_15",
+            "enabled": "enabled",
+            "name": "this is a pure function, it only uses the parameter x and constants (pure like a math function)",
+            "merged": false,
+            "keywords": [
+              "this is a pure function, it only uses the parameter x and constants (pure like a math function)"
+            ],
+            "eventId": "6"
+          },
+          {
+            "type": "show",
+            "id": "Group_16",
+            "enabled": "enabled",
+            "name": "this is not a pure function, it depends on user input. Calling it twice can give two different values",
+            "merged": false,
+            "keywords": [
+              "this is not a pure function, it depends on user input. Calling it twice can give two different values"
+            ],
+            "eventId": "8"
+          },
+          {
+            "type": "show",
+            "id": "Group_2",
+            "enabled": "enabled",
+            "name": "this is not a pure function either, it is accessing the global variable ‘C’. Depending on this variable, which may be modified by another function, the value may differ",
+            "merged": false,
+            "keywords": [
+              "this is not a pure function either, it is accessing the global variable ‘C’. Depending on this variable, which may be modified by another function, the value may differ"
+            ],
+            "eventId": "7"
+          },
+          {
+            "type": "show",
+            "id": "Functions_in_Haskell_are_pure_by_default__a_function__String___String___won_t_access_any_global_state__and_won_t_do_any_input_output_",
+            "enabled": "enabled",
+            "name": "Functions in Haskell are pure by default: a function “String → String”, won’t access any global state, and won’t do any input/output.",
+            "merged": false,
+            "keywords": [
+              "Functions in Haskell are pure by default: a function “String → String”, won’t access any global state, and won’t do any input/output."
+            ],
+            "eventId": "9"
+          },
+          {
+            "type": "show",
+            "id": "In_Haskell_you_have_to_tell_the_type_system_that_your_function_is_not_pure",
+            "enabled": "enabled",
+            "name": "In Haskell you have to tell the type system that your function is not pure",
+            "merged": false,
+            "keywords": [
+              "In Haskell you have to tell the type system that your function is not pure"
+            ],
+            "eventId": "10"
+          },
+          {
+            "type": "show",
+            "id": "Note_that_pure_functions_are_much_easier_to_analyse_and_understand",
+            "enabled": "enabled",
+            "name": "Note that pure functions are much easier to analyse and understand",
+            "merged": false,
+            "keywords": [
+              "Note that pure functions are much easier to analyse and understand"
+            ],
+            "eventId": "11"
+          }
+        ],
+        "keywords": [
+          "Suppose we have two Python functions",
+          "def f(x): ...",
+          "def g(): ...",
+          "impure effects"
+        ],
+        "eventId": "1",
+        "originalParams": {
+          "Group_1": {
+            "opacity": 1
+          },
+          "Is_a__b__": {
+            "opacity": 1
+          },
+          "Group_12": {
+            "opacity": 1
+          },
+          "Group_13": {
+            "opacity": 1
+          },
+          "Group_14": {
+            "opacity": 1
+          },
+          "Group_15": {
+            "opacity": 1
+          },
+          "Group_2": {
+            "opacity": 1
+          },
+          "Group_16": {
+            "opacity": 1
+          },
+          "Functions_in_Haskell_are_pure_by_default__a_function__String___String___won_t_access_any_global_state__and_won_t_do_any_input_output_": {
+            "opacity": 1
+          },
+          "In_Haskell_you_have_to_tell_the_type_system_that_your_function_is_not_pure": {
+            "opacity": 1
+          },
+          "Note_that_pure_functions_are_much_easier_to_analyse_and_understand": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "IO type function",
+        "id": "IO_type_function",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "What_is_the_type_of_this_function_telling_us_",
+            "enabled": "enabled",
+            "name": "What is the type of this function telling us?",
+            "merged": false,
+            "keywords": [
+              "What is the type of this function telling us?"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "_a__is_a_type_that_can_be_turned_into_String",
+            "enabled": "enabled",
+            "name": "‘a’ is a type that can be turned into String",
+            "merged": false,
+            "keywords": [
+              "‘a’ is a type that can be turned into String"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "______is_a_type__Unit_type__which_plays_the_role_of__void__in_other_languages",
+            "enabled": "enabled",
+            "name": "‘( )’ is a type. Unit type, which plays the role of ‘void’ in other languages",
+            "merged": false,
+            "keywords": [
+              "‘( )’ is a type. Unit type, which plays the role of ‘void’ in other languages"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "IO_means_the_function_is_not_pure__can_have_effects__In_this_case__this_function_writes_to_the_standard_output",
+            "enabled": "enabled",
+            "name": "IO means the function is not pure, can have effects. In this case, this function writes to the standard output",
+            "merged": false,
+            "keywords": [
+              "IO means the function is not pure, can have effects. In this case, this function writes to the standard output"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "Group_4",
+            "enabled": "enabled",
+            "name": "ghci> let x = print \"hello\" ghci> :t x x :: IO () ghci> x \"hello\" ghci>",
+            "merged": false,
+            "keywords": [
+              "ghci> let x = print \"hello\" ghci> :t x x :: IO () ghci> x \"hello\" ghci>"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "Group_42",
+            "enabled": "enabled",
+            "name": "x is an IO action",
+            "merged": false,
+            "keywords": [
+              "x is an IO action"
+            ],
+            "eventId": "6"
+          },
+          {
+            "type": "child",
+            "name": "unit type functions",
+            "id": "unit_type_functions",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "Group_5",
+                "enabled": "enabled",
+                "name": "Yes, but they are useless. They can only have the following definition",
+                "merged": false,
+                "keywords": [
+                  "Yes, but they are useless. They can only have the following definition",
+                  "f x = ()"
+                ],
+                "eventId": "1"
+              },
+              {
+                "type": "show",
+                "id": "The_only_reason_for_void_functions_in_other_languages_is_because_they_have_effects__they_may_change_the_global_state__or_print_something_to_the_screen__or_write_a_file__etc_",
+                "enabled": "enabled",
+                "name": "The only reason for void functions in other languages is because they have effects: they may change the global state, or print something to the screen, or write a file, etc.",
+                "merged": false,
+                "keywords": [
+                  "The only reason for void functions in other languages is because they have effects: they may change the global state, or print something to the screen, or write a file, etc."
+                ],
+                "eventId": "2"
+              },
+              {
+                "type": "show",
+                "id": "Group_52",
+                "enabled": "enabled",
+                "name": "So they are in fact equivalent to",
+                "merged": false,
+                "keywords": [
+                  "So they are in fact equivalent to",
+                  "f :: Int → IO ()"
+                ],
+                "eventId": "3"
+              }
+            ],
+            "keywords": [
+              "Can we have functions ?",
+              "f :: Int → ()",
+              "the equivalent of",
+              "void f(int x)",
+              "unit type functions"
+            ],
+            "eventId": "10",
+            "originalParams": {
+              "Group_5": {
+                "opacity": 1
+              },
+              "The_only_reason_for_void_functions_in_other_languages_is_because_they_have_effects__they_may_change_the_global_state__or_print_something_to_the_screen__or_write_a_file__etc_": {
+                "opacity": 1
+              },
+              "Group_52": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "show",
+            "id": "Group_43",
+            "enabled": "enabled",
+            "name": "What is the difference between",
+            "merged": false,
+            "keywords": [
+              "What is the difference between",
+              "show :: Show a => a -> String",
+              "and ‘print’ ?"
+            ],
+            "eventId": "7"
+          },
+          {
+            "type": "show",
+            "id": "Group_44",
+            "enabled": "enabled",
+            "name": "writeFile :: FilePath -> String -> IO ()",
+            "merged": false,
+            "keywords": [
+              "putStrLn :: String -> IO ()",
+              "getLine :: IO String",
+              "readFile :: FilePath -> IO String",
+              "writeFile :: FilePath -> String -> IO ()"
+            ],
+            "eventId": "8"
+          },
+          {
+            "type": "child",
+            "name": "pure impure",
+            "id": "pure_impure",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "Group_4",
+                "enabled": "enabled",
+                "name": "ok",
+                "merged": false,
+                "keywords": [
+                  "ok"
+                ],
+                "eventId": "1"
+              },
+              {
+                "type": "show",
+                "id": "Group_42",
+                "enabled": "enabled",
+                "name": "we can always assume that something pure is impure",
+                "merged": false,
+                "keywords": [
+                  "we can always assume that something pure is impure",
+                  "return :: a → IO a"
+                ],
+                "eventId": "2"
+              },
+              {
+                "type": "show",
+                "id": "Group_43",
+                "enabled": "enabled",
+                "name": "impossible",
+                "merged": false,
+                "keywords": [
+                  "impossible"
+                ],
+                "eventId": "3"
+              },
+              {
+                "type": "show",
+                "id": "Group_44",
+                "enabled": "enabled",
+                "name": "we cannot erase effects",
+                "merged": false,
+                "keywords": [
+                  "we cannot erase effects",
+                  "IO a → a"
+                ],
+                "eventId": "4"
+              }
+            ],
+            "keywords": [
+              "pure",
+              "impure",
+              "pure impure"
+            ],
+            "eventId": "9",
+            "originalParams": {
+              "Group_4": {
+                "opacity": 1
+              },
+              "Group_42": {
+                "opacity": 1
+              },
+              "Group_43": {
+                "opacity": 1
+              },
+              "Group_44": {
+                "opacity": 1
+              }
+            }
+          }
+        ],
+        "keywords": [
+          "Consider the print function",
+          "print :: Show a => a -> IO ()",
+          "ghci> print \"Hello World\" \"Hello World\" ghci>",
+          "IO type function"
+        ],
+        "eventId": "2",
+        "originalParams": {
+          "What_is_the_type_of_this_function_telling_us_": {
+            "opacity": 1
+          },
+          "_a__is_a_type_that_can_be_turned_into_String": {
+            "opacity": 1
+          },
+          "______is_a_type__Unit_type__which_plays_the_role_of__void__in_other_languages": {
+            "opacity": 1
+          },
+          "IO_means_the_function_is_not_pure__can_have_effects__In_this_case__this_function_writes_to_the_standard_output": {
+            "opacity": 1
+          },
+          "Group_4": {
+            "opacity": 1
+          },
+          "Group_42": {
+            "opacity": 1
+          },
+          "Group_43": {
+            "opacity": 1
+          },
+          "Group_44": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "mixing pure and impure",
+        "id": "mixing_pure_and_impure",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_4",
+            "enabled": "enabled",
+            "name": "we cannot directly apply f to x, we cannot get",
+            "merged": false,
+            "keywords": [
+              "If we have:",
+              "f :: a → b",
+              "x :: IO a",
+              "and",
+              "we cannot directly apply f to x, we cannot get",
+              "b",
+              "why?"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_42",
+            "enabled": "enabled",
+            "name": "but we should be able to get",
+            "merged": false,
+            "keywords": [
+              "but we should be able to get",
+              "IO b"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "fmap_____a___b____IO_a___IO_b",
+            "enabled": "enabled",
+            "name": "fmap :: (a → b) → IO a → IO b",
+            "merged": false,
+            "keywords": [
+              "fmap :: (a → b) → IO a → IO b"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Group_5",
+            "enabled": "enabled",
+            "name": "fmap :: Functor f => (a -> b) -> f a -> f b",
+            "merged": false,
+            "keywords": [
+              "in fact the definition is more general",
+              "fmap :: Functor f => (a -> b) -> f a -> f b"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "Group_43",
+            "enabled": "enabled",
+            "name": "types that implement the ‘fmap’ function in a meaningful way",
+            "merged": false,
+            "keywords": [
+              "types that implement the ‘fmap’ function in a meaningful way",
+              "fmap id = id",
+              "fmap (f . g) = fmap f . fmap g"
+            ],
+            "eventId": "5"
+          }
+        ],
+        "keywords": [
+          "We need to be able to mix pure and impure",
+          "mixing pure and impure"
+        ],
+        "eventId": "3",
+        "originalParams": {
+          "Group_4": {
+            "opacity": 1
+          },
+          "Group_42": {
+            "opacity": 1
+          },
+          "fmap_____a___b____IO_a___IO_b": {
+            "opacity": 1
+          },
+          "Group_5": {
+            "opacity": 1
+          },
+          "Group_43": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "fmap example",
+        "id": "fmap_example",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_5",
+            "enabled": "enabled",
+            "name": "ghci> :t f f :: IO [Char] ghci> f asdf \"Hello asdf\" ghci>",
+            "merged": false,
+            "keywords": [
+              "ghci> :t f f :: IO [Char] ghci> f asdf \"Hello asdf\" ghci>"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_52",
+            "enabled": "enabled",
+            "name": "There is also the bind operator",
+            "merged": false,
+            "keywords": [
+              "There is also the bind operator",
+              ">>= :: IO a → (a → IO b) → IO b"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Group_6",
+            "enabled": "enabled",
+            "name": "(>>=) :: Monad m => m a -> (a -> m b) -> m b",
+            "merged": false,
+            "keywords": [
+              "in fact it is more general",
+              "(>>=) :: Monad m => m a -> (a -> m b) -> m b",
+              "but you will learn about monads later"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Define_an_IO_action_that_prints_using_putStrLn__What_is_your_name___inputs_the_name_from_stdin_outputs__Hello_given_name_",
+            "enabled": "enabled",
+            "name": "Define an IO action that prints using putStrLn “What is your name?” inputs the name with getLine outputs “Hello given_name”",
+            "merged": false,
+            "keywords": [
+              "Define an IO action that prints using putStrLn “What is your name?” inputs the name with getLine outputs “Hello given_name”"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "putStrLn__What_is_your_name______________getLine________s____putStrLn____Hello______s_",
+            "enabled": "enabled",
+            "name": "putStrLn \"What is your name?\" >>= (\\_ -> getLine) >>= (\\s -> putStrLn $ \"Hello \" ++ s)",
+            "merged": false,
+            "keywords": [
+              "putStrLn \"What is your name?\" >>= (\\_ -> getLine) >>= (\\s -> putStrLn $ \"Hello \" ++ s)"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "Define_an_IO_action_that_prints_using_putStrLn__Enter_filename____reads_the_specified_file_prints_it_using_putStr",
+            "enabled": "enabled",
+            "name": "Define an IO action that prints using putStrLn “Enter filename: “ reads the specified file prints it using putStr",
+            "merged": false,
+            "keywords": [
+              "Define an IO action that prints using putStrLn “Enter filename: “ reads the specified file prints it using putStr"
+            ],
+            "eventId": "6"
+          },
+          {
+            "type": "show",
+            "id": "putStr__Enter_file_name_______________getLine______readFile_____putStr",
+            "enabled": "enabled",
+            "name": "putStr \"Enter file name: \" >>= (\\_ -> getLine) >>= readFile >>= putStr",
+            "merged": false,
+            "keywords": [
+              "putStr \"Enter file name: \" >>= (\\_ -> getLine) >>= readFile >>= putStr"
+            ],
+            "eventId": "7"
+          },
+          {
+            "type": "show",
+            "id": "To_simplify_writing_such_sequences__there_is_some_syntactic_sugar__do_notation",
+            "enabled": "enabled",
+            "name": "To simplify writing such sequences, there is some syntactic sugar: do notation",
+            "merged": false,
+            "keywords": [
+              "To simplify writing such sequences, there is some syntactic sugar: do notation"
+            ],
+            "eventId": "8"
+          }
+        ],
+        "keywords": [
+          "For example",
+          "f = fmap (\\s -> \"Hello \" ++ s) getLine",
+          "fmap example"
+        ],
+        "eventId": "4",
+        "originalParams": {
+          "Group_5": {
+            "opacity": 1
+          },
+          "Group_52": {
+            "opacity": 1
+          },
+          "Group_6": {
+            "opacity": 1
+          },
+          "Define_an_IO_action_that_prints_using_putStrLn__What_is_your_name___inputs_the_name_from_stdin_outputs__Hello_given_name_": {
+            "opacity": 1
+          },
+          "putStrLn__What_is_your_name______________getLine________s____putStrLn____Hello______s_": {
+            "opacity": 1
+          },
+          "Define_an_IO_action_that_prints_using_putStrLn__Enter_filename____reads_the_specified_file_prints_it_using_putStr": {
+            "opacity": 1
+          },
+          "putStr__Enter_file_name_______________getLine______readFile_____putStr": {
+            "opacity": 1
+          },
+          "To_simplify_writing_such_sequences__there_is_some_syntactic_sugar__do_notation": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "do notation",
+        "id": "do_notation",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_5",
+            "enabled": "enabled",
+            "name": "do block glues IO actions together",
+            "merged": false,
+            "keywords": [
+              "do block glues IO actions together"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_52",
+            "enabled": "enabled",
+            "name": "type of the whole action is the type of the last action, in this case IO ()",
+            "merged": false,
+            "keywords": [
+              "type of the whole action is the type of the last action, in this case IO ()"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Group_6",
+            "enabled": "enabled",
+            "name": "means: perform action a and bind its value to variable v",
+            "merged": false,
+            "keywords": [
+              "v ← a",
+              "in a do block this",
+              "means: perform action a and bind its value to variable v"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Group_53",
+            "enabled": "enabled",
+            "name": "putStr \"Enter file name: \" >>= (\\_ -> getLine) >>= readFile >>= putStr",
+            "merged": false,
+            "keywords": [
+              "Turn this example into a do block",
+              "putStr \"Enter file name: \" >>= (\\_ -> getLine) >>= readFile >>= putStr"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "cat____IO____cat___do_putStrLn__Enter_file_name___fn____getLine_xs____readFile_fn_putStr_xs",
+            "enabled": "enabled",
+            "name": "cat :: IO () cat = do putStrLn \"Enter file name:\" fn <- getLine xs <- readFile fn putStr xs",
+            "merged": false,
+            "keywords": [
+              "cat :: IO () cat = do putStrLn \"Enter file name:\" fn <- getLine xs <- readFile fn putStr xs"
+            ],
+            "eventId": "5"
+          }
+        ],
+        "keywords": [
+          "main :: IO () main = do putStrLn \"What is your name?\" s <- getLine putStrLn $ \"Hello \" ++ s",
+          "do notation"
+        ],
+        "eventId": "5",
+        "originalParams": {
+          "Group_5": {
+            "opacity": 1
+          },
+          "Group_6": {
+            "opacity": 1
+          },
+          "Group_52": {
+            "opacity": 1
+          },
+          "Group_53": {
+            "opacity": 1
+          },
+          "cat____IO____cat___do_putStrLn__Enter_file_name___fn____getLine_xs____readFile_fn_putStr_xs": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "do notation 2",
+        "id": "do_notation_2",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "bn____IO____bn___do_putStrLn__What_is_your_name___name____getLine_let_bigName___map_toUpper_name_putStrLn____Hi______bigName_______how_are_you__",
+            "enabled": "enabled",
+            "name": "bn :: IO () bn = do putStrLn \"What is your name?\" name <- getLine let bigName = map toUpper name putStrLn $ \"Hi \" ++ bigName ++ \", how are you?\"",
+            "merged": false,
+            "keywords": [
+              "bn :: IO () bn = do putStrLn \"What is your name?\" name <- getLine let bigName = map toUpper name putStrLn $ \"Hi \" ++ bigName ++ \", how are you?\""
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_5",
+            "enabled": "enabled",
+            "name": "perform IO action and store value in ‘name’",
+            "merged": false,
+            "keywords": [
+              "perform IO action and store value in ‘name’"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Group_6",
+            "enabled": "enabled",
+            "name": "take pure value and give it a name",
+            "merged": false,
+            "keywords": [
+              "take pure value and give it a name"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Group_52",
+            "enabled": "enabled",
+            "name": "p1 = do a <- return \"nice\" b <- return \"work\" putStrLn $ a ++ \" \" ++ b",
+            "merged": false,
+            "keywords": [
+              "E.g. these two actions are the same",
+              "p1 = do a <- return \"nice\" b <- return \"work\" putStrLn $ a ++ \" \" ++ b",
+              "p2 = do let a = \"nice\" b = \"work\" putStrLn $ a ++ \" \" ++ b"
+            ],
+            "eventId": "4"
+          }
+        ],
+        "keywords": [
+          "To give names to pure values, in a do block, use the keyword let",
+          "do notation 2"
+        ],
+        "eventId": "6",
+        "originalParams": {
+          "bn____IO____bn___do_putStrLn__What_is_your_name___name____getLine_let_bigName___map_toUpper_name_putStrLn____Hi______bigName_______how_are_you__": {
+            "opacity": 1
+          },
+          "Group_5": {
+            "opacity": 1
+          },
+          "Group_6": {
+            "opacity": 1
+          },
+          "Group_52": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "exercise",
+        "id": "exercise",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_6",
+            "enabled": "enabled",
+            "name": "$ cat a.csv        name, mark, studentid john, 55, 123123 $ ./column a.csv 0 name john $ ./column a.csv 1  mark  55 $ ./column a.csv 2  studentid  123123 $ ",
+            "merged": false,
+            "keywords": [
+              "$ cat a.csv        name, mark, studentid john, 55, 123123 $ ./column a.csv 0 name john $ ./column a.csv 1  mark  55 $ ./column a.csv 2  studentid  123123 $ "
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_5",
+            "enabled": "enabled",
+            "name": "You can use the following functions",
+            "merged": false,
+            "keywords": [
+              "You can use the following functions",
+              "getArgs :: IO [String]",
+              "unlines :: [String] -> String",
+              "lines :: String -> [String]",
+              "split :: Char -> String -> [String]"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "8_mins",
+            "enabled": "enabled",
+            "name": "8 mins",
+            "merged": false,
+            "keywords": [
+              "8 mins"
+            ],
+            "eventId": "11"
+          },
+          {
+            "type": "show",
+            "id": "main____IO____main___do_args____getArgs_if_length_args___2_then_putStrLn__too_few_arguments__else_do",
+            "enabled": "enabled",
+            "name": "main :: IO () main = do args <- getArgs if length args < 2 then putStrLn \"too few arguments\" else do",
+            "merged": false,
+            "keywords": [
+              "main :: IO () main = do args <- getArgs if length args < 2 then putStrLn \"too few arguments\" else do"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Group_52",
+            "enabled": "enabled",
+            "name": "why can we nest do?",
+            "merged": false,
+            "keywords": [
+              "why can we nest do?"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "let_fn___args____0_i___read___args____1",
+            "enabled": "enabled",
+            "name": "let fn = args !! 0 i = read $ args !! 1",
+            "merged": false,
+            "keywords": [
+              "let fn = args !! 0 i = read $ args !! 1"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "Group_53",
+            "enabled": "enabled",
+            "name": "why are we using let here?",
+            "merged": false,
+            "keywords": [
+              "why are we using let here?"
+            ],
+            "eventId": "10"
+          },
+          {
+            "type": "show",
+            "id": "Group_62",
+            "enabled": "enabled",
+            "name": "what is the type of ‘i’?",
+            "merged": false,
+            "keywords": [
+              "what is the type of ‘i’?"
+            ],
+            "eventId": "6"
+          },
+          {
+            "type": "show",
+            "id": "xs____readFile_fn_____return___lines",
+            "enabled": "enabled",
+            "name": "xs <- readFile fn >>= return . lines",
+            "merged": false,
+            "keywords": [
+              "xs <- readFile fn >>= return . lines"
+            ],
+            "eventId": "7"
+          },
+          {
+            "type": "show",
+            "id": "Group_63",
+            "enabled": "enabled",
+            "name": "explain types",
+            "merged": false,
+            "keywords": [
+              "explain types"
+            ],
+            "eventId": "8"
+          },
+          {
+            "type": "show",
+            "id": "putStr___unlines___columns_xs_i",
+            "enabled": "enabled",
+            "name": "putStr $ unlines $ columns xs i",
+            "merged": false,
+            "keywords": [
+              "putStr $ unlines $ columns xs i"
+            ],
+            "eventId": "9"
+          }
+        ],
+        "keywords": [
+          "Write a program that prints a given column of a csv file",
+          "exercise"
+        ],
+        "eventId": "7",
+        "originalParams": {
+          "Group_6": {
+            "opacity": 1
+          },
+          "Group_5": {
+            "opacity": 1
+          },
+          "main____IO____main___do_args____getArgs_if_length_args___2_then_putStrLn__too_few_arguments__else_do": {
+            "opacity": 1
+          },
+          "Group_52": {
+            "opacity": 1
+          },
+          "let_fn___args____0_i___read___args____1": {
+            "opacity": 1
+          },
+          "Group_62": {
+            "opacity": 1
+          },
+          "xs____readFile_fn_____return___lines": {
+            "opacity": 1
+          },
+          "Group_63": {
+            "opacity": 1
+          },
+          "putStr___unlines___columns_xs_i": {
+            "opacity": 1
+          },
+          "Group_53": {
+            "opacity": 1
+          },
+          "8_mins": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "exercise 2",
+        "id": "exercise_2",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "columns_____String_____Int_____String__columns_xs_i___map__column_i__xs",
+            "enabled": "enabled",
+            "name": "columns :: [String] -> Int -> [String] columns xs i = map (column i) xs",
+            "merged": false,
+            "keywords": [
+              "columns :: [String] -> Int -> [String] columns xs i = map (column i) xs"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "column____Int____String____String_column_i_x____split_____x_____i",
+            "enabled": "enabled",
+            "name": "column :: Int -> String -> String column i x = (split ',' x) !! i",
+            "merged": false,
+            "keywords": [
+              "column :: Int -> String -> String column i x = (split ',' x) !! i"
+            ],
+            "eventId": "2"
+          }
+        ],
+        "keywords": [
+          "exercise 2"
+        ],
+        "eventId": "8",
+        "originalParams": {
+          "columns_____String_____Int_____String__columns_xs_i___map__column_i__xs": {
+            "opacity": 1
+          },
+          "column____Int____String____String_column_i_x____split_____x_____i": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "parallelism and concurrency",
+        "id": "parallelism",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "It_is_important__for_real_world_programs__to_take_advantage_of_this_",
+            "enabled": "enabled",
+            "name": "It is important, for real world programs, to take advantage of this.",
+            "merged": false,
+            "keywords": [
+              "It is important, for real world programs, to take advantage of this."
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "There_are_two_notions__1__parallelism_2__concurrency",
+            "enabled": "enabled",
+            "name": "There are two notions: 1. parallelism 2. concurrency",
+            "merged": false,
+            "keywords": [
+              "There are two notions: 1. parallelism 2. concurrency"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "parallelism_is_for_performance_tasked_that_can_be_broken_into_subtasks__and_processed_independently_for_pure_computations",
+            "enabled": "enabled",
+            "name": "parallelism is for performance tasked that can be broken into subtasks, and processed independently for pure computations",
+            "merged": false,
+            "keywords": [
+              "parallelism is for performance tasked that can be broken into subtasks, and processed independently for pure computations"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "concurrency_is_for_combining_interacting_systems_various_processes_doing_different_tasks_and_communicating_between_them__e_g__take_user_input__while_waiting_for_the_webpage_to_download__for_IO__impure__computations",
+            "enabled": "enabled",
+            "name": "concurrency is for combining interacting systems various processes doing different tasks and communicating between them (e.g. take user input, while waiting for the webpage to download) for IO (impure) computations",
+            "merged": false,
+            "keywords": [
+              "concurrency is for combining interacting systems various processes doing different tasks and communicating between them (e.g. take user input, while waiting for the webpage to download) for IO (impure) computations"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "Parallelism_in_Haskell",
+            "enabled": "enabled",
+            "name": "Parallelism in Haskell",
+            "merged": false,
+            "keywords": [
+              "Parallelism in Haskell"
+            ],
+            "eventId": "5"
+          }
+        ],
+        "keywords": [
+          "Modern CPUs have a few cores. This means that they can run a few threads in parallel for performance",
+          "parallelism and concurrency"
+        ],
+        "eventId": "9",
+        "originalParams": {
+          "It_is_important__for_real_world_programs__to_take_advantage_of_this_": {
+            "opacity": 1
+          },
+          "There_are_two_notions__1__parallelism_2__concurrency": {
+            "opacity": 1
+          },
+          "parallelism_is_for_performance_tasked_that_can_be_broken_into_subtasks__and_processed_independently_for_pure_computations": {
+            "opacity": 1
+          },
+          "concurrency_is_for_combining_interacting_systems_various_processes_doing_different_tasks_and_communicating_between_them__e_g__take_user_input__while_waiting_for_the_webpage_to_download__for_IO__impure__computations": {
+            "opacity": 1
+          },
+          "Parallelism_in_Haskell": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "parallel 1",
+        "id": "parallel_1",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_5",
+            "enabled": "enabled",
+            "name": "spawn a new “thread” to evaluate the first argument, evaluate the second argument in parallel and return it",
+            "merged": false,
+            "keywords": [
+              "spawn a new “thread” to evaluate the first argument, evaluate the second argument in parallel and return it"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_52",
+            "enabled": "enabled",
+            "name": "first evaluate the first argument then return the second",
+            "merged": false,
+            "keywords": [
+              "first evaluate the first argument then return the second"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Group_53",
+            "enabled": "enabled",
+            "name": "which has the effect of evaluating ‘x’ and ‘y’ in parallel and then evaluating ‘someFunc x y’.",
+            "merged": false,
+            "keywords": [
+              "A common pattern to evaluate values ‘x’ and ‘y’ in parallel is",
+              "x `par` y `pseq` someFunc x y",
+              "which has the effect of evaluating ‘x’ and ‘y’ in parallel and then evaluating ‘someFunc x y’."
+            ],
+            "eventId": "3"
+          }
+        ],
+        "keywords": [
+          "There are two functions you need, both in the module GHC.Conc",
+          "par :: a -> b -> b",
+          "and",
+          "pseq :: a -> b -> b",
+          "parallel 1"
+        ],
+        "eventId": "10",
+        "originalParams": {
+          "Group_5": {
+            "opacity": 1
+          },
+          "Group_52": {
+            "opacity": 1
+          },
+          "Group_53": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "parallel 2",
+        "id": "parallel_2",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "fib____Int____Int_fib_n___n____1___1___otherwise___n1___n2___1_where_n1___fib__n_1__n2___fib__n_2__main____IO____main___print___fib_45",
+            "enabled": "enabled",
+            "name": "fib :: Int -> Int fib n | n <= 1 = 1 | otherwise = n1 + n2 + 1 where n1 = fib (n-1) n2 = fib (n-2) main :: IO () main = print $ fib 45",
+            "merged": false,
+            "keywords": [
+              "fib :: Int -> Int fib n | n <= 1 = 1 | otherwise = n1 + n2 + 1 where n1 = fib (n-1) n2 = fib (n-2) main :: IO () main = print $ fib 45"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "__stack_ghc_fib1_hs___1_of_2__Compiling_Main_______________fib1_hs__fib1_o____2_of_2__Linking_fib1___time___fib1_3672623805___fib1__79_04s_user_0_24s_system_97__cpu_1_21_72_total",
+            "enabled": "enabled",
+            "name": "$ stack ghc fib1.hs  [1 of 2] Compiling Main             ( fib1.hs, fib1.o ) [2 of 2] Linking fib1 $ time ./fib1 3672623805 ./fib1  79.04s user 0.24s system 97% cpu 1:21.72 total",
+            "merged": false,
+            "keywords": [
+              "$ stack ghc fib1.hs  [1 of 2] Compiling Main             ( fib1.hs, fib1.o ) [2 of 2] Linking fib1 $ time ./fib1 3672623805 ./fib1  79.04s user 0.24s system 97% cpu 1:21.72 total"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "import_GHC_Conc_fib____Int____Int_fib_n___n____1___1___otherwise___par_n1__pseq_n2__n1___n2___1___where_n1___fib__n_1__n2___fib__n_2__main____IO____main___print___fib_45",
+            "enabled": "enabled",
+            "name": "import GHC.Conc fib :: Int -> Int fib n | n <= 1 = 1 | otherwise = par n1 (pseq n2 (n1 + n2 + 1)) where n1 = fib (n-1) n2 = fib (n-2) main :: IO () main = print $ fib 45",
+            "merged": false,
+            "keywords": [
+              "import GHC.Conc fib :: Int -> Int fib n | n <= 1 = 1 | otherwise = par n1 (pseq n2 (n1 + n2 + 1)) where n1 = fib (n-1) n2 = fib (n-2) main :: IO () main = print $ fib 45"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "__stack_ghc_____threaded_fib2_hs__1_of_2__Compiling_Main_______________fib2_hs__fib2_o____2_of_2__Linking_fib2___time___fib2__RTS__N8_3672623805___fib2__RTS__N8__189_20s_user_4_82s_system_620__cpu_31_290_total",
+            "enabled": "enabled",
+            "name": "$ stack ghc -- -threaded fib2.hs [1 of 2] Compiling Main             ( fib2.hs, fib2.o ) [2 of 2] Linking fib2 $ time ./fib2 +RTS -N8 3672623805 ./fib2 +RTS -N8  189.20s user 4.82s system 620% cpu 31.290 total",
+            "merged": false,
+            "keywords": [
+              "$ stack ghc -- -threaded fib2.hs [1 of 2] Compiling Main             ( fib2.hs, fib2.o ) [2 of 2] Linking fib2 $ time ./fib2 +RTS -N8 3672623805 ./fib2 +RTS -N8  189.20s user 4.82s system 620% cpu 31.290 total"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "Group_6",
+            "enabled": "enabled",
+            "name": "this flag is needed to make the executable threaded",
+            "merged": false,
+            "keywords": [
+              "this flag is needed to make the executable threaded"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "Group_5",
+            "enabled": "enabled",
+            "name": "use 8 cores",
+            "merged": false,
+            "keywords": [
+              "use 8 cores"
+            ],
+            "eventId": "6"
+          },
+          {
+            "type": "child",
+            "name": "overhead",
+            "id": "overhead",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "Group_5",
+                "enabled": "enabled",
+                "name": "only parallelise up to depth 4 it does not make sense to spawn threads for simple computations",
+                "merged": false,
+                "keywords": [
+                  "only parallelise up to depth 4 it does not make sense to spawn threads for simple computations"
+                ],
+                "eventId": "1"
+              }
+            ],
+            "keywords": [
+              "Spawning threads has overhead, it is important to spawn threads that do substantial computation",
+              "import GHC.Conc fib :: Int -> Int -> Int fib depth n | n <= 1 = 1 | depth <= 0 = n1seq + n2seq + 1 | otherwise = par n1 (pseq n2 (n1 + n2 + 1)) where n1 = fib (depth - 1) (n - 1) n2 = fib (depth - 1) (n - 2) n1seq = fibSeq (n - 1) n2seq = fibSeq (n - 2) fibSeq :: Int -> Int fibSeq n | n <= 1 = 1 | otherwise = fibSeq (n-1) + fibSeq (n-2) + 1 main :: IO () main = print $ fib 4 45",
+              "overhead"
+            ],
+            "eventId": "7",
+            "originalParams": {
+              "Group_5": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "show",
+            "id": "__time___fib3__RTS__N8_3672623805___fib3__RTS__N8__98_31s_user_3_75s_system_492__cpu_20_706_total",
+            "enabled": "enabled",
+            "name": "$ time ./fib3 +RTS -N8 3672623805 ./fib3 +RTS -N8  98.31s user 3.75s system 492% cpu 20.706 total",
+            "merged": false,
+            "keywords": [
+              "$ time ./fib3 +RTS -N8 3672623805 ./fib3 +RTS -N8  98.31s user 3.75s system 492% cpu 20.706 total"
+            ],
+            "eventId": "8"
+          }
+        ],
+        "keywords": [
+          "Example",
+          "parallel 2"
+        ],
+        "eventId": "11",
+        "originalParams": {
+          "fib____Int____Int_fib_n___n____1___1___otherwise___n1___n2___1_where_n1___fib__n_1__n2___fib__n_2__main____IO____main___print___fib_45": {
+            "opacity": 1
+          },
+          "__stack_ghc_fib1_hs___1_of_2__Compiling_Main_______________fib1_hs__fib1_o____2_of_2__Linking_fib1___time___fib1_3672623805___fib1__79_04s_user_0_24s_system_97__cpu_1_21_72_total": {
+            "opacity": 1
+          },
+          "import_GHC_Conc_fib____Int____Int_fib_n___n____1___1___otherwise___par_n1__pseq_n2__n1___n2___1___where_n1___fib__n_1__n2___fib__n_2__main____IO____main___print___fib_45": {
+            "opacity": 1
+          },
+          "__stack_ghc_____threaded_fib2_hs__1_of_2__Compiling_Main_______________fib2_hs__fib2_o____2_of_2__Linking_fib2___time___fib2__RTS__N8_3672623805___fib2__RTS__N8__189_20s_user_4_82s_system_620__cpu_31_290_total": {
+            "opacity": 1
+          },
+          "Group_6": {
+            "opacity": 1
+          },
+          "Group_5": {
+            "opacity": 1
+          },
+          "__time___fib3__RTS__N8_3672623805___fib3__RTS__N8__98_31s_user_3_75s_system_492__cpu_20_706_total": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "concurrency",
+        "id": "concurrency",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "Multiple_threads__scheduled_to_run_in_some_nontrivial_fashion__accessing_the_same_resources",
+            "enabled": "enabled",
+            "name": "Multiple threads, scheduled to run in some nontrivial fashion, accessing the same resources",
+            "merged": false,
+            "keywords": [
+              "Multiple threads, scheduled to run in some nontrivial fashion, accessing the same resources"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Communicating_with_one_another_by_reading_writing_to_the_memory",
+            "enabled": "enabled",
+            "name": "Communicating with one another by reading/writing to the memory",
+            "merged": false,
+            "keywords": [
+              "Communicating with one another by reading/writing to the memory"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Group_7",
+            "enabled": "enabled",
+            "name": "creates a new thread to run the IO computation passed returns a thread id of the thread just created",
+            "merged": false,
+            "keywords": [
+              "Control.Concurrent",
+              "forkIO :: IO () -> IO ThreadId",
+              "creates a new thread to run the IO computation passed returns a thread id of the thread just created",
+              "when the main program finishes, all its threads are killed"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Group_72",
+            "enabled": "enabled",
+            "name": "synchronising variable, used for communication between concurrent threads. It can be thought of as a box, which may be empty or full.",
+            "merged": false,
+            "keywords": [
+              "threads are synchronised by communicating through MVars",
+              "MVar a",
+              "synchronising variable, used for communication between concurrent threads. It can be thought of as a box, which may be empty or full."
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "Group_73",
+            "enabled": "enabled",
+            "name": "or",
+            "merged": false,
+            "keywords": [
+              "a",
+              "or"
+            ],
+            "eventId": "5"
+          }
+        ],
+        "keywords": [
+          "Concurrency in Haskell",
+          "thread1",
+          "thread2",
+          "variable",
+          "read/write",
+          "concurrency"
+        ],
+        "eventId": "12",
+        "originalParams": {
+          "Multiple_threads__scheduled_to_run_in_some_nontrivial_fashion__accessing_the_same_resources": {
+            "opacity": 1
+          },
+          "Communicating_with_one_another_by_reading_writing_to_the_memory": {
+            "opacity": 1
+          },
+          "Group_7": {
+            "opacity": 1
+          },
+          "Group_72": {
+            "opacity": 1
+          },
+          "Group_73": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "MVar functions",
+        "id": "MVar_functions",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_7",
+            "enabled": "enabled",
+            "name": "create an MVar which is initially empty",
+            "merged": false,
+            "keywords": [
+              "newEmptyMVar :: IO (MVar a)",
+              "create an MVar which is initially empty"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_72",
+            "enabled": "enabled",
+            "name": "create an MVar which contains the supplied value.",
+            "merged": false,
+            "keywords": [
+              "newMVar :: a -> IO (MVar a)",
+              "create an MVar which contains the supplied value."
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Group_73",
+            "enabled": "enabled",
+            "name": "put a value into an MVar. If the MVar is currently full, putMVar will wait until it becomes empty.",
+            "merged": false,
+            "keywords": [
+              "putMVar :: MVar a -> a -> IO ()",
+              "put a value into an MVar. If the MVar is currently full, putMVar will wait until it becomes empty."
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Group_74",
+            "enabled": "enabled",
+            "name": "return the contents of the MVar. If the MVar is currently empty, take MVar will wait until it is full. After a take MVar, the MVar is left empty.",
+            "merged": false,
+            "keywords": [
+              "takeMVar :: MVar a -> IO a",
+              "return the contents of the MVar. If the MVar is currently empty, take MVar will wait until it is full. After a take MVar, the MVar is left empty."
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "Group_75",
+            "enabled": "enabled",
+            "name": "automatically read the contents of an MVar. If the MVar is currently empty, readMVar will wait until it is full. readMVar is guaranteed to receive the next putMVar.",
+            "merged": false,
+            "keywords": [
+              "readMVar :: MVar a -> IO a",
+              "automatically read the contents of an MVar. If the MVar is currently empty, readMVar will wait until it is full. readMVar is guaranteed to receive the next putMVar."
+            ],
+            "eventId": "5"
+          }
+        ],
+        "keywords": [
+          "MVar functions"
+        ],
+        "eventId": "13",
+        "originalParams": {
+          "Group_7": {
+            "opacity": 1
+          },
+          "Group_72": {
+            "opacity": 1
+          },
+          "Group_73": {
+            "opacity": 1
+          },
+          "Group_74": {
+            "opacity": 1
+          },
+          "Group_75": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "concurrency example",
+        "id": "concurrency_example",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "import_Control_Concurrent_import_System_Random_data_Coin___Head___Tail_deriving__Show__Eq__coinFlip____IO_Coin_coinFlip___do_r____randomIO____IO_Bool_return___if_r_then_Head_else_Tail_main___do_coin____coinFlip_putStrLn____Random_coin_is________show_coin__box____newMVar_coin_winner____newEmptyMVar_forkIO__process__A__winner_box__forkIO__process__B__winner_box__forkIO__process__C__winner_box__w____takeMVar_winner_putStrLn_w",
+            "enabled": "enabled",
+            "name": "import Control.Concurrent import System.Random data Coin = Head | Tail deriving (Show, Eq) coinFlip :: IO Coin coinFlip = do r <- randomIO :: IO Bool return $ if r then Head else Tail main = do coin <- coinFlip putStrLn $ \"Random coin is: \" ++ (show coin) box <- newMVar coin winner <- newEmptyMVar forkIO (process \"A\" winner box) forkIO (process \"B\" winner box) forkIO (process \"C\" winner box) w <- takeMVar winner putStrLn w",
+            "merged": false,
+            "keywords": [
+              "import Control.Concurrent import System.Random data Coin = Head | Tail deriving (Show, Eq) coinFlip :: IO Coin coinFlip = do r <- randomIO :: IO Bool return $ if r then Head else Tail main = do coin <- coinFlip putStrLn $ \"Random coin is: \" ++ (show coin) box <- newMVar coin winner <- newEmptyMVar forkIO (process \"A\" winner box) forkIO (process \"B\" winner box) forkIO (process \"C\" winner box) w <- takeMVar winner putStrLn w"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_8",
+            "enabled": "enabled",
+            "name": "1",
+            "merged": false,
+            "keywords": [
+              "1"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Group_82",
+            "enabled": "enabled",
+            "name": "2",
+            "merged": false,
+            "keywords": [
+              "2"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Group_83",
+            "enabled": "enabled",
+            "name": "3",
+            "merged": false,
+            "keywords": [
+              "3"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "child",
+            "name": "process def",
+            "id": "process_def",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "Group_8",
+                "enabled": "enabled",
+                "name": "take the parent coin from the box",
+                "merged": false,
+                "keywords": [
+                  "take the parent coin from the box"
+                ],
+                "eventId": "1"
+              },
+              {
+                "type": "show",
+                "id": "Group_82",
+                "enabled": "enabled",
+                "name": "flip own coin",
+                "merged": false,
+                "keywords": [
+                  "flip own coin"
+                ],
+                "eventId": "2"
+              },
+              {
+                "type": "show",
+                "id": "Group_83",
+                "enabled": "enabled",
+                "name": "check to see if they match",
+                "merged": false,
+                "keywords": [
+                  "check to see if they match"
+                ],
+                "eventId": "3"
+              },
+              {
+                "type": "show",
+                "id": "Group_84",
+                "enabled": "enabled",
+                "name": "if not, put coin back in the box and repeat",
+                "merged": false,
+                "keywords": [
+                  "if not, put coin back in the box and repeat"
+                ],
+                "eventId": "4"
+              }
+            ],
+            "keywords": [
+              "process :: String -> MVar String -> MVar Coin -> IO () process name winner box = do c1 <- takeMVar box putStrLn $ name ++ \"'s turn\" c2 <- coinFlip putStrLn $ \" -- got \" ++ (show c2) if c1 == c2 then putMVar winner $ \"Process \" ++ name ++ \" wins!\" else do putStrLn $ \" -- putting coin back in the box\" putMVar box c1 threadDelay 5 -- pause a little before looping process name winner box",
+              "process def"
+            ],
+            "eventId": "5",
+            "originalParams": {
+              "Group_8": {
+                "opacity": 1
+              },
+              "Group_82": {
+                "opacity": 1
+              },
+              "Group_83": {
+                "opacity": 1
+              },
+              "Group_84": {
+                "opacity": 1
+              }
+            }
+          }
+        ],
+        "keywords": [
+          "Example",
+          "parent thread tosses a coin puts the result in an MVar spawns three threads: A, B, C each thread: flips a coin until it is the same as the one flipped by parent thread, in which case puts its name on the winner MVar",
+          "concurrency example"
+        ],
+        "eventId": "14",
+        "originalParams": {
+          "import_Control_Concurrent_import_System_Random_data_Coin___Head___Tail_deriving__Show__Eq__coinFlip____IO_Coin_coinFlip___do_r____randomIO____IO_Bool_return___if_r_then_Head_else_Tail_main___do_coin____coinFlip_putStrLn____Random_coin_is________show_coin__box____newMVar_coin_winner____newEmptyMVar_forkIO__process__A__winner_box__forkIO__process__B__winner_box__forkIO__process__C__winner_box__w____takeMVar_winner_putStrLn_w": {
+            "opacity": 1
+          },
+          "Group_8": {
+            "opacity": 1
+          },
+          "Group_82": {
+            "opacity": 1
+          },
+          "Group_83": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "example run",
+        "id": "example_run",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [],
+        "keywords": [
+          "$ ./conc Random coin is: Tail A's turn -- got Head -- putting coin back in the box B's turn -- got Head -- putting coin back in the box C's turn -- got Head -- putting coin back in the box A's turn -- got Head -- putting coin back in the box B's turn -- got Head -- putting coin back in the box C's turn -- got Head -- putting coin back in the box A's turn -- got Tail Process A wins!",
+          "$ ./conc Random coin is: Tail A's turn -- got Tail Process A wins!",
+          "example run"
+        ],
+        "eventId": "15",
+        "originalParams": {}
+      },
+      {
+        "type": "show",
+        "id": "Thank_you_",
+        "enabled": "enabled",
+        "name": "Thank you!",
+        "merged": false,
+        "keywords": [
+          "Thank you!"
+        ],
+        "eventId": "16"
+      }
+    ],
+    "keywords": [
+      "Lecture 6",
+      "Sorting • Running Time • Complexity",
+      "ECS713P: Functional Programming",
+      "Edon Kelmendi e.kelmendi@qmul.ac.uk",
+      "recursion again • functions as central objects • map, fold, et al. • hoogle",
+      "root"
+    ],
+    "eventId": "root",
+    "originalParams": {
+      "Thank_you_": {
+        "opacity": 1
+      }
+    }
+  },
+  "treeTimeLine": [],
+  "chronicleTimeLine": []
+}

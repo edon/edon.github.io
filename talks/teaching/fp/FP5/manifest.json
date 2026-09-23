@@ -1,0 +1,1564 @@
+{
+  "version": 3,
+  "presentation": "Lecture  5",
+  "slideDict": {
+    "new_slide": "root",
+    "composition": "composition",
+    "composition_2": "composition_2",
+    "composition_3": "composition_3",
+    "application": "application",
+    "hoogle": "hoogle",
+    "debugging": "debugging",
+    "break_step": "break_step",
+    "type_and_data": "type_and_data",
+    "type_variables": "type_variables",
+    "typeclasses_1": "typeclasses_1",
+    "typeclasses": "typeclasses",
+    "subclassing": "subclassing",
+    "builtin_classes": "builtin_classes",
+    "show_read_example": "show_read_example",
+    "deriving_typeclasses": "deriving_typeclasses",
+    "foldable": "foldable",
+    "foldable2": "foldable2",
+    "exercise": "exercise"
+  },
+  "tree": {
+    "type": "child",
+    "name": "root",
+    "id": "new_slide",
+    "enabled": "enabled",
+    "merged": false,
+    "children": [
+      {
+        "type": "child",
+        "name": "composition",
+        "id": "composition",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "________b____c______a____b_____a____c",
+            "enabled": "enabled",
+            "name": "(.) :: (b -> c) -> (a -> b) -> a -> c",
+            "merged": false,
+            "keywords": [
+              "(.) :: (b -> c) -> (a -> b) -> a -> c"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "function_composition",
+            "enabled": "enabled",
+            "name": "function composition",
+            "merged": false,
+            "keywords": [
+              "function composition"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Group_2",
+            "enabled": "enabled",
+            "name": "($) :: (a -> b) -> a -> b",
+            "merged": false,
+            "keywords": [
+              "($) :: (a -> b) -> a -> b",
+              "function application"
+            ],
+            "eventId": "4"
+          }
+        ],
+        "keywords": [
+          "map :: (a -> b) -> [a] -> [b]",
+          "filter :: (a -> Bool) -> [a] -> [a]",
+          "zip :: [a] -> [b] -> [(a, b)]",
+          "zipWith :: (a -> b -> c) -> [a] -> [b] -> [c]",
+          "foldl :: (b -> a -> b) -> b -> [a] -> b",
+          "foldr :: (a -> b -> b) -> b -> [a] -> b",
+          "composition"
+        ],
+        "eventId": "1",
+        "originalParams": {
+          "________b____c______a____b_____a____c": {
+            "opacity": 1
+          },
+          "function_composition": {
+            "opacity": 1
+          },
+          "Group_2": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "composition 2",
+        "id": "composition_2",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "does_a_given_string_have_even_length",
+            "enabled": "enabled",
+            "name": "does a given string have even length",
+            "merged": false,
+            "keywords": [
+              "does a given string have even length"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_1",
+            "enabled": "enabled",
+            "name": "length :: String -> Int",
+            "merged": false,
+            "keywords": [
+              "length :: String -> Int",
+              "even :: Int -> Bool"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "evenLen____String____Bool_evenLen___even___length",
+            "enabled": "enabled",
+            "name": "evenLen :: String -> Bool evenLen = even . length",
+            "merged": false,
+            "keywords": [
+              "evenLen :: String -> Bool evenLen = even . length"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "Group_2",
+            "enabled": "enabled",
+            "name": "Write a function which gives the initials of a name, e.g.",
+            "merged": false,
+            "keywords": [
+              "Write a function which gives the initials of a name, e.g.",
+              "initials :: String -> String",
+              "ghci> initials \"john doe\" \"JD\" ghci>"
+            ],
+            "eventId": "3"
+          }
+        ],
+        "keywords": [
+          "(.) :: (b -> c) -> (a -> b) -> a -> c",
+          "function composition",
+          "composition 2"
+        ],
+        "eventId": "2",
+        "originalParams": {
+          "does_a_given_string_have_even_length": {
+            "opacity": 1
+          },
+          "Group_1": {
+            "opacity": 1
+          },
+          "Group_2": {
+            "opacity": 1
+          },
+          "evenLen____String____Bool_evenLen___even___length": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "composition 3",
+        "id": "composition_3",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "words",
+            "enabled": "enabled",
+            "name": "words",
+            "merged": false,
+            "keywords": [
+              "words"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "map_head__",
+            "enabled": "enabled",
+            "name": "map head .",
+            "merged": false,
+            "keywords": [
+              "map head ."
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "map_toUpper__",
+            "enabled": "enabled",
+            "name": "map toUpper .",
+            "merged": false,
+            "keywords": [
+              "map toUpper ."
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Group_2",
+            "enabled": "enabled",
+            "name": "initials xs = map toUpper (map head (words xs))",
+            "merged": false,
+            "keywords": [
+              "you can, of course, also write",
+              "initials xs = map toUpper (map head (words xs))"
+            ],
+            "eventId": "4"
+          }
+        ],
+        "keywords": [
+          "Use functions",
+          "words :: String → [String] head :: String → Char toUpper :: Char → Char",
+          "initials =",
+          "composition 3"
+        ],
+        "eventId": "3",
+        "originalParams": {
+          "words": {
+            "opacity": 1
+          },
+          "map_head__": {
+            "opacity": 1
+          },
+          "map_toUpper__": {
+            "opacity": 1
+          },
+          "Group_2": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "application",
+        "id": "application",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "what_s_the_point_of_writing_f___x_when_we_can_write_f_x__",
+            "enabled": "enabled",
+            "name": "what’s the point of writing f $ x when we can write f x ?",
+            "merged": false,
+            "keywords": [
+              "what’s the point of writing f $ x when we can write f x ?"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "____as_an_infix_operator_has_very_low_priority",
+            "enabled": "enabled",
+            "name": "($) as an infix operator has very low priority",
+            "merged": false,
+            "keywords": [
+              "($) as an infix operator has very low priority"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "____as_an_infix_operator_has_very_low_priority",
+            "enabled": "enabled",
+            "name": "($) as an infix operator has very low priority",
+            "merged": false,
+            "keywords": [
+              "($) as an infix operator has very low priority"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Group_22",
+            "enabled": "enabled",
+            "name": "is the same as",
+            "merged": false,
+            "keywords": [
+              "f g x",
+              "(f g) x",
+              "is the same as"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "Group_23",
+            "enabled": "enabled",
+            "name": "is the same as",
+            "merged": false,
+            "keywords": [
+              "f $ g x",
+              "f (g x)",
+              "while",
+              "is the same as"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "Group_24",
+            "enabled": "enabled",
+            "name": "It is useful syntax when we have a sequence of function applications (very common), e.g. instead of writing",
+            "merged": false,
+            "keywords": [
+              "It is useful syntax when we have a sequence of function applications (very common), e.g. instead of writing",
+              "we can write",
+              "putStrLn (show (length (filter even [1..20])))",
+              "putStrLn $ show $ length $ filter even [1..20]"
+            ],
+            "eventId": "6"
+          }
+        ],
+        "keywords": [
+          "($) :: (a -> b) -> a -> b",
+          "function application",
+          "application"
+        ],
+        "eventId": "4",
+        "originalParams": {
+          "what_s_the_point_of_writing_f___x_when_we_can_write_f_x__": {
+            "opacity": 1
+          },
+          "____as_an_infix_operator_has_very_low_priority": {
+            "opacity": 1
+          },
+          "Group_22": {
+            "opacity": 1
+          },
+          "Group_23": {
+            "opacity": 1
+          },
+          "Group_24": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "hoogle",
+        "id": "hoogle",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "image_1",
+            "enabled": "enabled",
+            "name": "image 1",
+            "merged": false,
+            "keywords": [
+              "image 1"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_3",
+            "enabled": "enabled",
+            "name": "searched by type",
+            "merged": false,
+            "keywords": [
+              "searched by type"
+            ],
+            "eventId": "2"
+          }
+        ],
+        "keywords": [
+          "How does one even find a function like:",
+          "words :: String → [String]",
+          "hoogle"
+        ],
+        "eventId": "5",
+        "originalParams": {
+          "image_1": {
+            "opacity": 1
+          },
+          "Group_3": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "debugging",
+        "id": "debugging",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_3",
+            "enabled": "enabled",
+            "name": "print a string and return second argument",
+            "merged": false,
+            "keywords": [
+              "trace :: String -> a -> a",
+              "print a string and return second argument"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_4",
+            "enabled": "enabled",
+            "name": "qsort :: Ord a => [a] -> [a] qsort [] = [] qsort (x:xs) = qsort left ++ [x] ++ qsort right where left = filter (<= x) xs right = filter (> x) xs",
+            "merged": false,
+            "keywords": [
+              "E.g.",
+              "qsort :: Ord a => [a] -> [a] qsort [] = [] qsort (x:xs) = qsort left ++ [x] ++ qsort right where left = filter (<= x) xs right = filter (> x) xs",
+              "ghci> qsort [2,1,3] [1,2,3] ghci>"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Group_5",
+            "enabled": "enabled",
+            "name": "qsort :: (Show a, Ord a) => [a] -> [a] qsort [] = [] qsort (x:xs) = qsort (trace (show left) left) ++ [x] ++ qsort right where left = filter (<= x) xs right = filter (> x) xs",
+            "merged": false,
+            "keywords": [
+              "qsort :: (Show a, Ord a) => [a] -> [a] qsort [] = [] qsort (x:xs) = qsort (trace (show left) left) ++ [x] ++ qsort right where left = filter (<= x) xs right = filter (> x) xs",
+              "ghci> qsort [2,1,3] [1] [] [1,2[] ,3] ghci>"
+            ],
+            "eventId": "3"
+          }
+        ],
+        "keywords": [
+          "Debugging",
+          "debugging"
+        ],
+        "eventId": "6",
+        "originalParams": {
+          "Group_3": {
+            "opacity": 1
+          },
+          "Group_4": {
+            "opacity": 1
+          },
+          "Group_5": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "break step",
+        "id": "break_step",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [],
+        "keywords": [
+          "It is less intuitive, but there is breaking / stepping inside ghci",
+          "ghci> :break 2 Breakpoint 0 activated at qs.hs:2:16-17 ghci> qsort [2,1,3] Stopped in Main.qsort, qs.hs:2:16-17 _result :: [a] = _ [qs.hs:2:16-17] ghci> :step Stopped in Main.qsort, qs.hs:3:30-47 _result :: [Integer] = _ right :: [Integer] = _ x :: Integer = 1 [qs.hs:3:30-47] ghci> :continue",
+          "line number",
+          "break step"
+        ],
+        "eventId": "7",
+        "originalParams": {}
+      },
+      {
+        "type": "child",
+        "name": "type and data",
+        "id": "type_and_data",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_5",
+            "enabled": "enabled",
+            "name": "type String = [Char] type Position = (Int, Int) type Distance = Int",
+            "merged": false,
+            "keywords": [
+              "type synonyms",
+              "type String = [Char] type Position = (Int, Int) type Distance = Int"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_6",
+            "enabled": "enabled",
+            "name": "use: to give more information to the reader e.g. avoids functions",
+            "merged": false,
+            "keywords": [
+              "use: to give more information to the reader e.g. avoids functions",
+              "f :: String → String → String → String"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "toUpperString____String____String_move____Position____Distance____Position",
+            "enabled": "enabled",
+            "name": "toUpperString :: String -> String move :: Position -> Distance -> Position",
+            "merged": false,
+            "keywords": [
+              "toUpperString :: String -> String move :: Position -> Distance -> Position"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Group_62",
+            "enabled": "enabled",
+            "name": "data Direction = North | South | East | West",
+            "merged": false,
+            "keywords": [
+              "data types",
+              "data Direction = North | South | East | West"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "data_BTree___Node_String_BTree_BTree___Leaf_String___Empty",
+            "enabled": "enabled",
+            "name": "data BTree = Node String BTree BTree | Leaf String | Empty",
+            "merged": false,
+            "keywords": [
+              "data BTree = Node String BTree BTree | Leaf String | Empty"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "Group_63",
+            "enabled": "enabled",
+            "name": "recursive",
+            "merged": false,
+            "keywords": [
+              "recursive"
+            ],
+            "eventId": "6"
+          },
+          {
+            "type": "show",
+            "id": "Group_64",
+            "enabled": "enabled",
+            "name": "data Person = Person { fname :: String , lname :: String , age :: Int } mike = Person { fname = \"Mike\", lname = \"Smith\", age = 42 } adam = Person { fname = \"Adam\", lname = \"Jones\", age = 35 }",
+            "merged": false,
+            "keywords": [
+              "records",
+              "data Person = Person { fname :: String , lname :: String , age :: Int } mike = Person { fname = \"Mike\", lname = \"Smith\", age = 42 } adam = Person { fname = \"Adam\", lname = \"Jones\", age = 35 }"
+            ],
+            "eventId": "7"
+          },
+          {
+            "type": "show",
+            "id": "Group_52",
+            "enabled": "enabled",
+            "name": "ghci> :type fname fname :: Person -> String ghci> fname mike \"Mike\" ghci> age adam 35 ghci>",
+            "merged": false,
+            "keywords": [
+              "ghci> :type fname fname :: Person -> String ghci> fname mike \"Mike\" ghci> age adam 35 ghci>"
+            ],
+            "eventId": "8"
+          }
+        ],
+        "keywords": [
+          "Recall from the 2nd lecture, how to make new types",
+          "type and data"
+        ],
+        "eventId": "8",
+        "originalParams": {
+          "Group_5": {
+            "opacity": 1
+          },
+          "Group_6": {
+            "opacity": 1
+          },
+          "toUpperString____String____String_move____Position____Distance____Position": {
+            "opacity": 1
+          },
+          "Group_62": {
+            "opacity": 1
+          },
+          "data_BTree___Node_String_BTree_BTree___Leaf_String___Empty": {
+            "opacity": 1
+          },
+          "Group_63": {
+            "opacity": 1
+          },
+          "Group_64": {
+            "opacity": 1
+          },
+          "Group_52": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "type variables",
+        "id": "type_variables",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_5",
+            "enabled": "enabled",
+            "name": "ghci> length \"hipopotamus\" 11 ghci> length [1..10] 10 ghci>",
+            "merged": false,
+            "keywords": [
+              "ghci> length \"hipopotamus\" 11 ghci> length [1..10] 10 ghci>"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "length_____a____Int",
+            "enabled": "enabled",
+            "name": "length :: [a] → Int",
+            "merged": false,
+            "keywords": [
+              "length :: [a] → Int"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Group_52",
+            "enabled": "enabled",
+            "name": "what is this?",
+            "merged": false,
+            "keywords": [
+              "what is this?"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "type_variable___stands_for_any_type__a_",
+            "enabled": "enabled",
+            "name": "type variable • stands for any type ‘a’",
+            "merged": false,
+            "keywords": [
+              "type variable • stands for any type ‘a’"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "another_example_",
+            "enabled": "enabled",
+            "name": "another example?",
+            "merged": false,
+            "keywords": [
+              "another example?"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "map_____a____b______a______b_",
+            "enabled": "enabled",
+            "name": "map :: (a -> b) -> [a] -> [b]",
+            "merged": false,
+            "keywords": [
+              "map :: (a -> b) -> [a] -> [b]"
+            ],
+            "eventId": "6"
+          },
+          {
+            "type": "show",
+            "id": "Group_53",
+            "enabled": "enabled",
+            "name": "lower case for type variables, typically upper case for concrete types",
+            "merged": false,
+            "keywords": [
+              "lower case for type variables, typically upper case for concrete types",
+              "a,b,c,t1,t2,..."
+            ],
+            "eventId": "7"
+          },
+          {
+            "type": "show",
+            "id": "Group_54",
+            "enabled": "enabled",
+            "name": "We saw that type variables can also be used in data type definitions",
+            "merged": false,
+            "keywords": [
+              "We saw that type variables can also be used in data type definitions",
+              "data BTree a = Node a (BTree a) (BTree a) | Empty"
+            ],
+            "eventId": "15"
+          },
+          {
+            "type": "show",
+            "id": "Group_55",
+            "enabled": "enabled",
+            "name": "x = Node “abc” Empty (Node 123 Empty Empty)",
+            "merged": false,
+            "keywords": [
+              "anything wrong with this:",
+              "x = Node “abc” Empty (Node 123 Empty Empty)"
+            ],
+            "eventId": "16"
+          },
+          {
+            "type": "show",
+            "id": "mixing_a_tree_of_strings_with_a_tree_of_ints",
+            "enabled": "enabled",
+            "name": "mixing a tree of strings with a tree of ints",
+            "merged": false,
+            "keywords": [
+              "mixing a tree of strings with a tree of ints"
+            ],
+            "eventId": "17"
+          },
+          {
+            "type": "show",
+            "id": "How_is_BTree_like_a_function_on_types_",
+            "enabled": "enabled",
+            "name": "How is BTree like a function on types?",
+            "merged": false,
+            "keywords": [
+              "How is BTree like a function on types?"
+            ],
+            "eventId": "19"
+          },
+          {
+            "type": "show",
+            "id": "Group_57",
+            "enabled": "enabled",
+            "name": "Here is another very useful polymorphic data type",
+            "merged": false,
+            "keywords": [
+              "Here is another very useful polymorphic data type",
+              "data Maybe a = Just a | Nothing"
+            ],
+            "eventId": "20"
+          },
+          {
+            "type": "show",
+            "id": "find_____a___Bool_____a____Maybe_a",
+            "enabled": "enabled",
+            "name": "find :: (a → Bool) → [a] → Maybe a",
+            "merged": false,
+            "keywords": [
+              "find :: (a → Bool) → [a] → Maybe a"
+            ],
+            "eventId": "21"
+          },
+          {
+            "type": "show",
+            "id": "Group_56",
+            "enabled": "enabled",
+            "name": "type Table k v = [(k,v)] findPersonAge :: Name -> Table Name Age -> Maybe Age",
+            "merged": false,
+            "keywords": [
+              "We can have multiple type parameters, e.g.",
+              "type Table k v = [(k,v)] findPersonAge :: Name -> Table Name Age -> Maybe Age"
+            ],
+            "eventId": "18"
+          }
+        ],
+        "keywords": [
+          "What is the type of function length?",
+          "type variables"
+        ],
+        "eventId": "9",
+        "originalParams": {
+          "Group_5": {
+            "opacity": 1
+          },
+          "length_____a____Int": {
+            "opacity": 1
+          },
+          "Group_52": {
+            "opacity": 1
+          },
+          "type_variable___stands_for_any_type__a_": {
+            "opacity": 1
+          },
+          "another_example_": {
+            "opacity": 1
+          },
+          "map_____a____b______a______b_": {
+            "opacity": 1
+          },
+          "Group_53": {
+            "opacity": 1
+          },
+          "Group_54": {
+            "opacity": 1
+          },
+          "Group_55": {
+            "opacity": 1
+          },
+          "mixing_a_tree_of_strings_with_a_tree_of_ints": {
+            "opacity": 1
+          },
+          "Group_56": {
+            "opacity": 1
+          },
+          "How_is_BTree_like_a_function_on_types_": {
+            "opacity": 1
+          },
+          "Group_57": {
+            "opacity": 1
+          },
+          "find_____a___Bool_____a____Maybe_a": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "typeclasses 1",
+        "id": "typeclasses_1",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "you_can_add_any_two_things__as_long_as_they_are_numbers",
+            "enabled": "enabled",
+            "name": "you can add any two things, as long as they are numbers",
+            "merged": false,
+            "keywords": [
+              "you can add any two things, as long as they are numbers"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_55",
+            "enabled": "enabled",
+            "name": "as long as ‘a’ belongs to the class ‘Num’ this function has an implementation",
+            "merged": false,
+            "keywords": [
+              "as long as ‘a’ belongs to the class ‘Num’ this function has an implementation",
+              "typeclasses"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "a_collection_of_types_that_support_some_operation__interfaces_in_OOP_",
+            "enabled": "enabled",
+            "name": "a collection of types that support some operation (interfaces in OOP)",
+            "merged": false,
+            "keywords": [
+              "a collection of types that support some operation (interfaces in OOP)"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Group_56",
+            "enabled": "enabled",
+            "name": "what type should mergeSort have?",
+            "merged": false,
+            "keywords": [
+              "[Int] -> [Int]",
+              "mergeSort ::",
+              "Recall",
+              "what type should mergeSort have?"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "mergeSort____Ord_a_____a_____a_",
+            "enabled": "enabled",
+            "name": "mergeSort :: Ord a => [a] → [a]",
+            "merged": false,
+            "keywords": [
+              "mergeSort :: Ord a => [a] → [a]"
+            ],
+            "eventId": "5"
+          }
+        ],
+        "keywords": [
+          "(+) :: Num a => a -> a -> a",
+          "what does this mean?",
+          "typeclasses 1"
+        ],
+        "eventId": "12",
+        "originalParams": {
+          "you_can_add_any_two_things__as_long_as_they_are_numbers": {
+            "opacity": 1
+          },
+          "Group_55": {
+            "opacity": 1
+          },
+          "a_collection_of_types_that_support_some_operation__interfaces_in_OOP_": {
+            "opacity": 1
+          },
+          "Group_56": {
+            "opacity": 1
+          },
+          "mergeSort____Ord_a_____a_____a_": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "typeclasses",
+        "id": "typeclasses",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_5",
+            "enabled": "enabled",
+            "name": "default implementation",
+            "merged": false,
+            "keywords": [
+              "default implementation"
+            ],
+            "eventId": "10"
+          },
+          {
+            "type": "show",
+            "id": "types__a__that_belong_to_the_class__Eq_a__are_type_for_which_we_have_the_function______implemented",
+            "enabled": "enabled",
+            "name": "types ‘a’ that belong to the class ‘Eq a’ are type for which we have the function (==) implemented",
+            "merged": false,
+            "keywords": [
+              "types ‘a’ that belong to the class ‘Eq a’ are type for which we have the function (==) implemented"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_52",
+            "enabled": "enabled",
+            "name": "instance Eq Direction where North == North = True South == South = True East == East = True West == West = True _ == _ = False",
+            "merged": false,
+            "keywords": [
+              "Making instances",
+              "instance Eq Direction where North == North = True South == South = True East == East = True West == West = True _ == _ = False"
+            ],
+            "eventId": "11"
+          },
+          {
+            "type": "show",
+            "id": "data_Position___Position_Int_Int_instance_Eq_Position_where__Position_x1_y1______Position_x2_y2_____x1____x2______y1____y2_",
+            "enabled": "enabled",
+            "name": "data Position = Position Int Int instance Eq Position where (Position x1 y1) == (Position x2 y2) = (x1 == x2) && (y1 == y2)",
+            "merged": false,
+            "keywords": [
+              "data Position = Position Int Int instance Eq Position where (Position x1 y1) == (Position x2 y2) = (x1 == x2) && (y1 == y2)"
+            ],
+            "eventId": "12"
+          },
+          {
+            "type": "show",
+            "id": "Group_6",
+            "enabled": "enabled",
+            "name": "class Listable t where toList :: t a -> [a]",
+            "merged": false,
+            "keywords": [
+              "class Listable t where toList :: t a -> [a]",
+              "types that you can list"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Write_an_instance_for_this_typeclass",
+            "enabled": "enabled",
+            "name": "Write an instance for this typeclass",
+            "merged": false,
+            "keywords": [
+              "Write an instance for this typeclass"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "instance_Listable____where",
+            "enabled": "enabled",
+            "name": "instance Listable [] where",
+            "merged": false,
+            "keywords": [
+              "instance Listable [] where"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "toList___id",
+            "enabled": "enabled",
+            "name": "toList = id",
+            "merged": false,
+            "keywords": [
+              "toList = id"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "Group_62",
+            "enabled": "enabled",
+            "name": "data BTree a = Node a (BTree a) (BTree a) | Empty",
+            "merged": false,
+            "keywords": [
+              "Write an instance for",
+              "data BTree a = Node a (BTree a) (BTree a) | Empty"
+            ],
+            "eventId": "6"
+          },
+          {
+            "type": "show",
+            "id": "instance_Listable_BTree_where_toList____BTree_a_____a__toList_Empty__",
+            "enabled": "enabled",
+            "name": "instance Listable BTree where toList :: BTree a -> [a] toList Empty =",
+            "merged": false,
+            "keywords": [
+              "instance Listable BTree where toList :: BTree a -> [a] toList Empty ="
+            ],
+            "eventId": "7"
+          },
+          {
+            "type": "show",
+            "id": "__",
+            "enabled": "enabled",
+            "name": "[]",
+            "merged": false,
+            "keywords": [
+              "[]"
+            ],
+            "eventId": "8"
+          },
+          {
+            "type": "show",
+            "id": "toList__Node_x_left_right____x____toList_left____toList_right_",
+            "enabled": "enabled",
+            "name": "toList (Node x left right) = x : (toList left ++ toList right)",
+            "merged": false,
+            "keywords": [
+              "toList (Node x left right) = x : (toList left ++ toList right)"
+            ],
+            "eventId": "9"
+          }
+        ],
+        "keywords": [
+          "Defining typeclasses",
+          "class Eq a where (==) :: a -> a -> Bool (/=) :: a -> a -> Bool x /= y = not (x == y)",
+          "typeclasses"
+        ],
+        "eventId": "10",
+        "originalParams": {
+          "types__a__that_belong_to_the_class__Eq_a__are_type_for_which_we_have_the_function______implemented": {
+            "opacity": 1
+          },
+          "Group_6": {
+            "opacity": 1
+          },
+          "Write_an_instance_for_this_typeclass": {
+            "opacity": 1
+          },
+          "instance_Listable____where": {
+            "opacity": 1
+          },
+          "toList___id": {
+            "opacity": 1
+          },
+          "Group_62": {
+            "opacity": 1
+          },
+          "instance_Listable_BTree_where_toList____BTree_a_____a__toList_Empty__": {
+            "opacity": 1
+          },
+          "__": {
+            "opacity": 1
+          },
+          "toList__Node_x_left_right____x____toList_left____toList_right_": {
+            "opacity": 1
+          },
+          "Group_5": {
+            "opacity": 1
+          },
+          "Group_52": {
+            "opacity": 1
+          },
+          "data_Position___Position_Int_Int_instance_Eq_Position_where__Position_x1_y1______Position_x2_y2_____x1____x2______y1____y2_": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "subclassing",
+        "id": "subclassing",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_5",
+            "enabled": "enabled",
+            "name": "class (Show a, Eq a) => ShowIfEq a where mshow :: a -> String",
+            "merged": false,
+            "keywords": [
+              "There is multiple inheritance",
+              "class (Show a, Eq a) => ShowIfEq a where mshow :: a -> String"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_52",
+            "enabled": "enabled",
+            "name": "‘a’ needs to belong to both these classes",
+            "merged": false,
+            "keywords": [
+              "‘a’ needs to belong to both these classes"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Also_you_can_have_two_subclasses_of_the_same_class",
+            "enabled": "enabled",
+            "name": "Also you can have two subclasses of the same class",
+            "merged": false,
+            "keywords": [
+              "Also you can have two subclasses of the same class"
+            ],
+            "eventId": "3"
+          }
+        ],
+        "keywords": [
+          "class Eq a => Ord a where (<) :: a -> a -> Bool (<=) :: a -> a -> Bool (>) :: a -> a -> Bool (>=) :: a -> a -> Bool",
+          "We can create subclasses in Haskell",
+          "subclassing"
+        ],
+        "eventId": "11",
+        "originalParams": {
+          "Group_5": {
+            "opacity": 1
+          },
+          "Group_52": {
+            "opacity": 1
+          },
+          "Also_you_can_have_two_subclasses_of_the_same_class": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "builtin classes",
+        "id": "builtin_classes",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_6",
+            "enabled": "enabled",
+            "name": "(/) :: Fractional a => a -> a -> a",
+            "merged": false,
+            "keywords": [
+              "numbers",
+              "(+) :: Num a => a -> a -> a",
+              "(-) :: Num a => a -> a -> a",
+              "(/) :: Fractional a => a -> a -> a",
+              "div :: Integral a => a -> a -> a",
+              "mod :: Integral a => a -> a -> a"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_62",
+            "enabled": "enabled",
+            "name": "pred :: Enum a => a -> a succ :: Enum a => a -> a enumFromTo :: Enum a => a -> a -> [a]",
+            "merged": false,
+            "keywords": [
+              "things you can enumerate",
+              "pred :: Enum a => a -> a succ :: Enum a => a -> a enumFromTo :: Enum a => a -> a -> [a]"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Group_63",
+            "enabled": "enabled",
+            "name": "ghci> ['a'..'l'] \"abcdefghijkl\" ghci>",
+            "merged": false,
+            "keywords": [
+              "ghci> ['a'..'l'] \"abcdefghijkl\" ghci>"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Group_64",
+            "enabled": "enabled",
+            "name": "-- types that support conversion to String class Show a where show :: a -> String -- types that support conversion from String class Read a where read :: String -> a",
+            "merged": false,
+            "keywords": [
+              "-- types that support conversion to String class Show a where show :: a -> String -- types that support conversion from String class Read a where read :: String -> a"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "child",
+            "name": "show read example",
+            "id": "show_read_example",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "Group_6",
+                "enabled": "enabled",
+                "name": "helps interpreter choose particular instance",
+                "merged": false,
+                "keywords": [
+                  "helps interpreter choose particular instance"
+                ],
+                "eventId": "1"
+              }
+            ],
+            "keywords": [
+              "ghci> show True \"True\" ghci> show [1,2,3] \"[1,2,3]\" ghci> 1 + read \"2\" 3 ghci> read \"[1,2,3]\" *** Exception: Prelude.read: no parse ghci> read \"[1,2,3]\" :: [Int] [1,2,3] ghci>",
+              "show read example"
+            ],
+            "eventId": "5",
+            "originalParams": {
+              "Group_6": {
+                "opacity": 1
+              }
+            }
+          }
+        ],
+        "keywords": [
+          "We saw Eq, Ord which are builtin classes, there are a few others",
+          "taken from https://web.cs.dal.ca/~nzeh/Teaching/3137/haskell/polymorphism/standard_classes/",
+          "builtin classes"
+        ],
+        "eventId": "13",
+        "originalParams": {
+          "Group_6": {
+            "opacity": 1
+          },
+          "Group_62": {
+            "opacity": 1
+          },
+          "Group_63": {
+            "opacity": 1
+          },
+          "Group_64": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "deriving typeclasses",
+        "id": "deriving_typeclasses",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "data_Person___Person___fname____String___lname____String___age____Int___mike___Person___fname____Mike___lname____Smith___age___42___adam___Person___fname____Adam___lname____Jones___age___35__",
+            "enabled": "enabled",
+            "name": "data Person = Person { fname :: String , lname :: String , age :: Int } mike = Person { fname = \"Mike\", lname = \"Smith\", age = 42 } adam = Person { fname = \"Adam\", lname = \"Jones\", age = 35 }",
+            "merged": false,
+            "keywords": [
+              "data Person = Person { fname :: String , lname :: String , age :: Int } mike = Person { fname = \"Mike\", lname = \"Smith\", age = 42 } adam = Person { fname = \"Adam\", lname = \"Jones\", age = 35 }"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_6",
+            "enabled": "enabled",
+            "name": "ghci> mike == adam <interactive>:4:6: error: [GHC-39999] • No instance for ‘Eq Person’ arising from a use of ‘==’ • In the expression: mike == adam In an equation for ‘it’: it = mike == adam ghci>",
+            "merged": false,
+            "keywords": [
+              "ghci> mike == adam <interactive>:4:6: error: [GHC-39999] • No instance for ‘Eq Person’ arising from a use of ‘==’ • In the expression: mike == adam In an equation for ‘it’: it = mike == adam ghci>"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Group_62",
+            "enabled": "enabled",
+            "name": "data Person = Person { fname :: String , lname :: String , age :: Int } deriving (Eq, Show)",
+            "merged": false,
+            "keywords": [
+              "data Person = Person { fname :: String , lname :: String , age :: Int } deriving (Eq, Show)"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Group_63",
+            "enabled": "enabled",
+            "name": "ghci> mike == adam False ghci> mike Person {fname = \"Mike\", lname = \"Smith\", age = 42} ghci>",
+            "merged": false,
+            "keywords": [
+              "ghci> mike == adam False ghci> mike Person {fname = \"Mike\", lname = \"Smith\", age = 42} ghci>"
+            ],
+            "eventId": "4"
+          }
+        ],
+        "keywords": [
+          "Instead of writing boilerplate instances, sometimes it is possible to derive the implementations automatically",
+          "deriving typeclasses"
+        ],
+        "eventId": "14",
+        "originalParams": {
+          "data_Person___Person___fname____String___lname____String___age____Int___mike___Person___fname____Mike___lname____Smith___age___42___adam___Person___fname____Adam___lname____Jones___age___35__": {
+            "opacity": 1
+          },
+          "Group_6": {
+            "opacity": 1
+          },
+          "Group_62": {
+            "opacity": 1
+          },
+          "Group_63": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "foldable",
+        "id": "foldable",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_7",
+            "enabled": "enabled",
+            "name": "In fact, in the Haskell libraries these functions are a little more general",
+            "merged": false,
+            "keywords": [
+              "In fact, in the Haskell libraries these functions are a little more general",
+              "foldr :: Foldable t => (a -> b -> b) -> b -> t a -> b",
+              "foldl :: Foldable t => (b -> a -> b) -> b -> t a -> b"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Group_72",
+            "enabled": "enabled",
+            "name": "length :: Foldable t => t a -> Int",
+            "merged": false,
+            "keywords": [
+              "even",
+              "length :: Foldable t => t a -> Int"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Group_73",
+            "enabled": "enabled",
+            "name": "basically types that you can implement foldr for",
+            "merged": false,
+            "keywords": [
+              "basically types that you can implement foldr for"
+            ],
+            "eventId": "4"
+          }
+        ],
+        "keywords": [
+          "foldl :: (b -> a -> b) -> b -> [a] -> b",
+          "foldr :: (a -> b -> b) -> b -> [a] -> b",
+          "Recall",
+          "foldable"
+        ],
+        "eventId": "15",
+        "originalParams": {
+          "Group_7": {
+            "opacity": 1
+          },
+          "Group_72": {
+            "opacity": 1
+          },
+          "Group_73": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "foldable2",
+        "id": "foldable2",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_7",
+            "enabled": "enabled",
+            "name": "flip :: (a -> b -> c) -> (b -> a -> c)",
+            "merged": false,
+            "keywords": [
+              "Let",
+              "what does this do",
+              "flip :: (a -> b -> c) -> (b -> a -> c)",
+              "foldl (flip (:)) [] [1,2,3,4,5]"
+            ],
+            "eventId": "1"
+          }
+        ],
+        "keywords": [
+          "foldl (+) 0 [5,2,3,5,1,10]",
+          "foldr (+) 0 [5,2,3,5,1,10]",
+          "taken from https://web.cs.dal.ca/~nzeh/Teaching/3137/haskell/standard_containers/list_functions/folds/",
+          "foldable2"
+        ],
+        "eventId": "16",
+        "originalParams": {
+          "Group_7": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "exercise",
+        "id": "exercise",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_7",
+            "enabled": "enabled",
+            "name": "generating function",
+            "merged": false,
+            "keywords": [
+              "generating function"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "from__b__apply_generating_function_to_get_an__a__and_a_new__b___Repeat_to_get_a_list_of__a_s",
+            "enabled": "enabled",
+            "name": "from ‘b’ apply generating function to get an ‘a’ and a new ‘b’. Repeat to get a list of ‘a’s",
+            "merged": false,
+            "keywords": [
+              "from ‘b’ apply generating function to get an ‘a’ and a new ‘b’. Repeat to get a list of ‘a’s"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Group_8",
+            "enabled": "enabled",
+            "name": "gen x = if x > 10 then Nothing else Just (x, x+1)",
+            "merged": false,
+            "keywords": [
+              "gen x = if x > 10 then Nothing else Just (x, x+1)",
+              "What does",
+              "unfoldr gen 0",
+              "equal?"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "_0_1_2_3_4_5_6_7_8_9_10_",
+            "enabled": "enabled",
+            "name": "[0,1,2,3,4,5,6,7,8,9,10]",
+            "merged": false,
+            "keywords": [
+              "[0,1,2,3,4,5,6,7,8,9,10]"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "Group_82",
+            "enabled": "enabled",
+            "name": "ghci> :t primes primes :: [Integer] ghci> take 20 primes [2,3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71] ghci>",
+            "merged": false,
+            "keywords": [
+              "Use unfoldr and sieve of Eratosthenes to define the infinite list of prime numbers:",
+              "ghci> :t primes primes :: [Integer] ghci> take 20 primes [2,3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71] ghci>"
+            ],
+            "eventId": "5"
+          }
+        ],
+        "keywords": [
+          "We can also somewhat unfold",
+          "unfoldr :: (b -> Maybe (a, b)) -> b -> [a]",
+          "(it’s in module Data.List)",
+          "exercise"
+        ],
+        "eventId": "17",
+        "originalParams": {
+          "Group_7": {
+            "opacity": 1
+          },
+          "from__b__apply_generating_function_to_get_an__a__and_a_new__b___Repeat_to_get_a_list_of__a_s": {
+            "opacity": 1
+          },
+          "Group_8": {
+            "opacity": 1
+          },
+          "_0_1_2_3_4_5_6_7_8_9_10_": {
+            "opacity": 1
+          },
+          "Group_82": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "show",
+        "id": "Thank_you_",
+        "enabled": "enabled",
+        "name": "Thank you!",
+        "merged": false,
+        "keywords": [
+          "Thank you!"
+        ],
+        "eventId": "18"
+      }
+    ],
+    "keywords": [
+      "Lecture 5",
+      "Sorting • Running Time • Complexity",
+      "ECS713P: Functional Programming",
+      "Edon Kelmendi e.kelmendi@qmul.ac.uk",
+      "recursion again • functions as central objects • map, fold, et al. • hoogle",
+      "root"
+    ],
+    "eventId": "root",
+    "originalParams": {
+      "Thank_you_": {
+        "opacity": 1
+      }
+    }
+  },
+  "treeTimeLine": [],
+  "chronicleTimeLine": []
+}
