@@ -1,0 +1,1223 @@
+{
+  "version": 3,
+  "presentation": "Lecture 9",
+  "slideDict": {
+    "new_slide": "root",
+    "Maybe": "Maybe",
+    "Maybe_2": "Maybe_2",
+    "Maybe_3": "Maybe_3",
+    "Either": "Either",
+    "Either_2": "Either_2",
+    "error": "error",
+    "Exceptions": "Exceptions",
+    "Exceptions_2": "Exceptions_2",
+    "Exceptions_3": "Exceptions_3",
+    "Exercise": "Exercise",
+    "Exercise_2": "Exercise_2",
+    "Exercise_3": "Exercise_3",
+    "Lazy_Evaluation": "Lazy_Evaluation",
+    "Bangs": "Bangs",
+    "Tracing_evaluation": "Tracing_evaluation",
+    "Tracing_evaluation_2": "Tracing_evaluation_2",
+    "Weak_Head_Normal_Form": "Weak_Head_Normal_Form",
+    "Strict_Data": "Strict_Data"
+  },
+  "tree": {
+    "type": "child",
+    "name": "root",
+    "id": "new_slide",
+    "enabled": "enabled",
+    "merged": false,
+    "children": [
+      {
+        "type": "child",
+        "name": "Maybe",
+        "id": "Maybe",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "data_Maybe_a___Nothing___Just_a",
+            "enabled": "enabled",
+            "name": "data Maybe a = Nothing | Just a",
+            "merged": false,
+            "keywords": [
+              "data Maybe a = Nothing | Just a"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Text",
+            "enabled": "enabled",
+            "name": "Maybe is used when there is no value to return. It does not mean that there is a problem with the system, it means there is no value, and we do not care why there is no value, or it is evident why.",
+            "merged": false,
+            "keywords": [
+              "Maybe is used when there is no value to return. It does not mean that there is a problem with the system, it means there is no value, and we do not care why there is no value, or it is evident why."
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Group_1",
+            "enabled": "enabled",
+            "name": "students = [(123, \"jane\"), (124, \"joe\")] sid = 123 case lookup sid students of Nothing -> \"no name specified\" Just name -> \"Name: \" ++ show name",
+            "merged": false,
+            "keywords": [
+              "E.g.",
+              "lookup :: (Eq a) => a -> [(a,b)] -> Maybe b lookup key [] = Nothing lookup key ((x,y):xys) | key == x = Just y | otherwise = lookup key xys",
+              "students = [(123, \"jane\"), (124, \"joe\")] sid = 123 case lookup sid students of Nothing -> \"no name specified\" Just name -> \"Name: \" ++ show name"
+            ],
+            "eventId": "3"
+          }
+        ],
+        "keywords": [
+          "There are 4 main ways of handling errors in Haskell: (1) Maybe (2) Either (3) error (4) Exceptions",
+          "Maybe"
+        ],
+        "eventId": "1",
+        "originalParams": {
+          "data_Maybe_a___Nothing___Just_a": {
+            "opacity": 1
+          },
+          "Text": {
+            "opacity": 1
+          },
+          "Group_1": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Maybe 2",
+        "id": "Maybe_2",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "maybe__no_name_specified____n_____Name_______show_n___lookup_sid_students_",
+            "enabled": "enabled",
+            "name": "maybe \"no name specified\" (\\n -> \"Name: \" ++ show n) (lookup sid students)",
+            "merged": false,
+            "keywords": [
+              "maybe \"no name specified\" (\\n -> \"Name: \" ++ show n) (lookup sid students)"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_1",
+            "enabled": "enabled",
+            "name": "fromMaybe :: a -> Maybe a -> a",
+            "merged": false,
+            "keywords": [
+              "Other useful functions:",
+              "isJust :: Maybe a -> Bool",
+              "isNothing :: Maybe a -> Bool",
+              "fromMaybe :: a -> Maybe a -> a",
+              "listToMaybe :: [a] -> Maybe a",
+              "maybeToList :: Maybe a -> [a]"
+            ],
+            "eventId": "2"
+          }
+        ],
+        "keywords": [
+          "You can also use the deconstructor",
+          "maybe :: b -> (a -> b) -> Maybe a -> b",
+          "default value",
+          "Maybe 2"
+        ],
+        "eventId": "2",
+        "originalParams": {
+          "maybe__no_name_specified____n_____Name_______show_n___lookup_sid_students_": {
+            "opacity": 1
+          },
+          "Group_1": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Maybe 3",
+        "id": "Maybe_3",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "instance_Monad_Maybe_where__Just_x______k___k_x_Nothing_________Nothing",
+            "enabled": "enabled",
+            "name": "instance Monad Maybe where (Just x) >>= k = k x Nothing >>= _ = Nothing",
+            "merged": false,
+            "keywords": [
+              "instance Monad Maybe where (Just x) >>= k = k x Nothing >>= _ = Nothing"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "Explain_what_do_I_mean_by__chain_computations_",
+            "enabled": "enabled",
+            "name": "Explain what do I mean by “chain computations”",
+            "merged": false,
+            "keywords": [
+              "Explain what do I mean by “chain computations”"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_1",
+            "enabled": "enabled",
+            "name": "-- (last name, mark) -- mark is out of 40 marks = [(\"smith\", \"22\"), (\"smithson\", \"34\")] -- (id, last name) students = [(123, \"smith\"), (234, \"smithson\")] -- (id, mark out of 100 as Double) idmarks = ...",
+            "merged": false,
+            "keywords": [
+              "how to define?",
+              "-- (last name, mark) -- mark is out of 40 marks = [(\"smith\", \"22\"), (\"smithson\", \"34\")] -- (id, last name) students = [(123, \"smith\"), (234, \"smithson\")] -- (id, mark out of 100 as Double) idmarks = ..."
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "map_tosf_students_where_tosf__id__name_____id__lookup_name_marks_____readMaybe_____tofrac__tofrac____Int____Maybe_Double_tofrac_x___Just___fromIntegral_x___25___10",
+            "enabled": "enabled",
+            "name": "map tosf students where tosf (id, name) = (id, lookup name marks >>= readMaybe >>= tofrac) tofrac :: Int -> Maybe Double tofrac x = Just $ fromIntegral x * 25 / 10",
+            "merged": false,
+            "keywords": [
+              "map tosf students where tosf (id, name) = (id, lookup name marks >>= readMaybe >>= tofrac) tofrac :: Int -> Maybe Double tofrac x = Just $ fromIntegral x * 25 / 10"
+            ],
+            "eventId": "3"
+          }
+        ],
+        "keywords": [
+          "Maybe is also a monad, which allows us to chain computations",
+          "How to define?",
+          "Maybe 3"
+        ],
+        "eventId": "3",
+        "originalParams": {
+          "Explain_what_do_I_mean_by__chain_computations_": {
+            "opacity": 1
+          },
+          "Group_1": {
+            "opacity": 1
+          },
+          "map_tosf_students_where_tosf__id__name_____id__lookup_name_marks_____readMaybe_____tofrac__tofrac____Int____Maybe_Double_tofrac_x___Just___fromIntegral_x___25___10": {
+            "opacity": 1
+          },
+          "instance_Monad_Maybe_where__Just_x______k___k_x_Nothing_________Nothing": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Either",
+        "id": "Either",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_1",
+            "enabled": "enabled",
+            "name": "either :: (a -> c) -> (b -> c) -> Either a b -> c",
+            "merged": false,
+            "keywords": [
+              "A useful function:",
+              "either :: (a -> c) -> (b -> c) -> Either a b -> c"
+            ],
+            "eventId": "1"
+          }
+        ],
+        "keywords": [
+          "A type with more information is Either",
+          "Use this for when an error is common;",
+          "data Either a b = Left a | Right b",
+          "runParser :: Parser a -> Text -> Either ParseError a",
+          "Either SomeError a",
+          "is a return type that means that an error is common, probably due to some wrong input. It also gives more information than just Nothing",
+          "E.g.",
+          "Either"
+        ],
+        "eventId": "4",
+        "originalParams": {
+          "Group_1": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Either 2",
+        "id": "Either_2",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "instance_Monad__Either_e__where_Left_l_________Left_l_Right_r_____k___k_r",
+            "enabled": "enabled",
+            "name": "instance Monad (Either e) where Left l >>= _ = Left l Right r >>= k = k r",
+            "merged": false,
+            "keywords": [
+              "instance Monad (Either e) where Left l >>= _ = Left l Right r >>= k = k r"
+            ],
+            "eventId": "1"
+          }
+        ],
+        "keywords": [
+          "Either is also a monad • Guess definition",
+          "Either 2"
+        ],
+        "eventId": "5",
+        "originalParams": {
+          "instance_Monad__Either_e__where_Left_l_________Left_l_Right_r_____k___k_r": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "error",
+        "id": "error",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "This_causes_the_program_to_stop_and_crash__so_it_is_used_only_for_errors_from_which_we_cannot_recover_",
+            "enabled": "enabled",
+            "name": "This causes the program to stop and crash, so it is used only for errors from which we cannot recover.",
+            "merged": false,
+            "keywords": [
+              "This causes the program to stop and crash, so it is used only for errors from which we cannot recover."
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "head_____a_____a_head__x______x_head______error__empty_list_",
+            "enabled": "enabled",
+            "name": "head :: [a] -> a head (x:_) = x head [] = error \"empty list\"",
+            "merged": false,
+            "keywords": [
+              "head :: [a] -> a head (x:_) = x head [] = error \"empty list\""
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Group_4",
+            "enabled": "enabled",
+            "name": "ghci> 4 `div` 0   *** Exception: divide by zero   ghci> head []   *** Exception: Prelude.head: empty list",
+            "merged": false,
+            "keywords": [
+              "ghci> 4 `div` 0   *** Exception: divide by zero   ghci> head []   *** Exception: Prelude.head: empty list"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Group_42",
+            "enabled": "enabled",
+            "name": "We try not to mix exceptions with pure code",
+            "merged": false,
+            "keywords": [
+              "This function actually throws an exception",
+              "We try not to mix exceptions with pure code"
+            ],
+            "eventId": "4"
+          }
+        ],
+        "keywords": [
+          "There is the error function",
+          "error :: HasCallStack => [Char] -> a",
+          "error"
+        ],
+        "eventId": "6",
+        "originalParams": {
+          "This_causes_the_program_to_stop_and_crash__so_it_is_used_only_for_errors_from_which_we_cannot_recover_": {
+            "opacity": 1
+          },
+          "head_____a_____a_head__x______x_head______error__empty_list_": {
+            "opacity": 1
+          },
+          "Group_4": {
+            "opacity": 1
+          },
+          "Group_42": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Exceptions",
+        "id": "Exceptions",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "catch____IO_a_____IOError____IO_a_____IO_a",
+            "enabled": "enabled",
+            "name": "catch :: IO a -> (IOError -> IO a) -> IO a",
+            "merged": false,
+            "keywords": [
+              "catch :: IO a -> (IOError -> IO a) -> IO a"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_4",
+            "enabled": "enabled",
+            "name": "IO action to execute, which may throw an exception",
+            "merged": false,
+            "keywords": [
+              "IO action to execute, which may throw an exception"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Group_42",
+            "enabled": "enabled",
+            "name": "What to do in case exception is thrown",
+            "merged": false,
+            "keywords": [
+              "What to do in case exception is thrown"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Group_43",
+            "enabled": "enabled",
+            "name": "catch :: Exception e => IO a -> (e -> IO a) -> IO a",
+            "merged": false,
+            "keywords": [
+              "catch :: Exception e => IO a -> (e -> IO a) -> IO a",
+              "In fact the type is more general"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "try____Exception_e____IO_a____IO__Either_e_a_",
+            "enabled": "enabled",
+            "name": "try :: Exception e => IO a -> IO (Either e a)",
+            "merged": false,
+            "keywords": [
+              "try :: Exception e => IO a -> IO (Either e a)"
+            ],
+            "eventId": "5"
+          }
+        ],
+        "keywords": [
+          "Exceptions are more suitable for IO code",
+          "Consider this simple example:",
+          "main = toTry `catch` handler      toTry :: IO ()   toTry = do (fileName:_) <- getArgs              contents <- readFile fileName              putStrLn $ \"The file has \" ++ show (length (lines contents)) ++ \" lines!\"      handler :: IOError -> IO ()   handler e = putStrLn \"Something went wrong\" ",
+          "Exceptions"
+        ],
+        "eventId": "7",
+        "originalParams": {
+          "catch____IO_a_____IOError____IO_a_____IO_a": {
+            "opacity": 1
+          },
+          "Group_4": {
+            "opacity": 1
+          },
+          "Group_42": {
+            "opacity": 1
+          },
+          "Group_43": {
+            "opacity": 1
+          },
+          "try____Exception_e____IO_a____IO__Either_e_a_": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Exceptions 2",
+        "id": "Exceptions_2",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_5",
+            "enabled": "enabled",
+            "name": "isDoesNotExistError :: IOError -> Bool",
+            "merged": false,
+            "keywords": [
+              "predicate giving us the type of error",
+              "isDoesNotExistError :: IOError -> Bool"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_6",
+            "enabled": "enabled",
+            "name": "ioError re-throws the exception, i.e. it makes a new error",
+            "merged": false,
+            "keywords": [
+              "ioError :: IOException -> IO a",
+              "ioError re-throws the exception, i.e. it makes a new error"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Group_52",
+            "enabled": "enabled",
+            "name": "has this type because after throwing the exception it can be considered as any IO action",
+            "merged": false,
+            "keywords": [
+              "has this type because after throwing the exception it can be considered as any IO action"
+            ],
+            "eventId": "3"
+          }
+        ],
+        "keywords": [
+          "IOError contains information",
+          "main = toTry `catch` handler      toTry :: IO ()   toTry = do (fileName:_) <- getArgs              contents <- readFile fileName              putStrLn $ \"The file has \" ++ show (length (lines contents)) ++ \" lines!\"      handler :: IOError -> IO ()   handler e       | isDoesNotExistError e = putStrLn \"The file doesn't exist!\"       | otherwise = ioError e ",
+          "Exceptions 2"
+        ],
+        "eventId": "8",
+        "originalParams": {
+          "Group_5": {
+            "opacity": 1
+          },
+          "Group_6": {
+            "opacity": 1
+          },
+          "Group_52": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Exceptions 3",
+        "id": "Exceptions_3",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_5",
+            "enabled": "enabled",
+            "name": "is true when exception is made with the function userError, e.g.",
+            "merged": false,
+            "keywords": [
+              "is true when exception is made with the function userError, e.g.",
+              "ioError $ userError \"remote computer unplugged!\""
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_52",
+            "enabled": "enabled",
+            "name": "We can also extract information from some errors, not only predicates:",
+            "merged": false,
+            "keywords": [
+              "We can also extract information from some errors, not only predicates:",
+              "ioeGetFileName :: IOError -> Maybe FilePath"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Group_53",
+            "enabled": "enabled",
+            "name": "allows you to throw an exception in a particular thread",
+            "merged": false,
+            "keywords": [
+              "Other functions to keep in mind:",
+              "is more general than ioError",
+              "throwIO :: (HasCallStack, Exception e) => e -> IO a",
+              "throwTo :: Exception e => ThreadId -> e -> IO ()",
+              "allows you to throw an exception in a particular thread"
+            ],
+            "eventId": "3"
+          }
+        ],
+        "keywords": [
+          "There are a number of other predicates for IOError",
+          "isAlreadyExistsError isDoesNotExistError isAlreadyInUseError isFullError isEOFError isIllegalOperation isPermissionError isUserError",
+          "Exceptions 3"
+        ],
+        "eventId": "9",
+        "originalParams": {
+          "Group_5": {
+            "opacity": 1
+          },
+          "Group_52": {
+            "opacity": 1
+          },
+          "Group_53": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Exercise",
+        "id": "Exercise",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_6",
+            "enabled": "enabled",
+            "name": "expressions :: [Integer] -> [Expr] findExpression :: Integer -> [Integer] -> IO (Maybe Expr)",
+            "merged": false,
+            "keywords": [
+              "Implement two functions:",
+              "expressions :: [Integer] -> [Expr] findExpression :: Integer -> [Integer] -> IO (Maybe Expr)"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "expressions_generates_all_permitted_expressions__including_all_parenthesisations__For_an_empty_list__return_____findExpression_returns_any_expression_whose_value_equals_the_target__or_Nothing_if_none_exists__If_evaluating_a_candidate_raises_DivideByZero__discard_that_candidate_and_continue_searching__Stop_searching_as_soon_as_a_matching_expression_is_found_",
+            "enabled": "enabled",
+            "name": "expressions generates all permitted expressions, including all parenthesisations. For an empty list, return []. findExpression returns any expression whose value equals the target, or Nothing if none exists. If evaluating a candidate raises DivideByZero, discard that candidate and continue searching. Stop searching as soon as a matching expression is found.",
+            "merged": false,
+            "keywords": [
+              "expressions generates all permitted expressions, including all parenthesisations. For an empty list, return []. findExpression returns any expression whose value equals the target, or Nothing if none exists. If evaluating a candidate raises DivideByZero, discard that candidate and continue searching. Stop searching as soon as a matching expression is found."
+            ],
+            "eventId": "2"
+          }
+        ],
+        "keywords": [
+          "Exercise",
+          "data Expr = Lit Integer | Add Expr Expr | Sub Expr Expr | Mul Expr Expr | Div Expr Expr deriving Show eval :: Expr -> Integer eval (Lit n) = n eval (Add a b) = eval a + eval b eval (Sub a b) = eval a - eval b eval (Mul a b) = eval a * eval b eval (Div a b) = eval a `div` eval b",
+          "div by 0 throws exception"
+        ],
+        "eventId": "10",
+        "originalParams": {
+          "Group_6": {
+            "opacity": 1
+          },
+          "expressions_generates_all_permitted_expressions__including_all_parenthesisations__For_an_empty_list__return_____findExpression_returns_any_expression_whose_value_equals_the_target__or_Nothing_if_none_exists__If_evaluating_a_candidate_raises_DivideByZero__discard_that_candidate_and_continue_searching__Stop_searching_as_soon_as_a_matching_expression_is_found_": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Exercise 2",
+        "id": "Exercise_2",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "expressions_____Integer______Expr__expressions_________expressions__n_____Lit_n__expressions_ns_____operator_left_right___i_____1____length_ns___1____let__leftNumbers__rightNumbers____splitAt_i_ns___left____expressions_leftNumbers___right____expressions_rightNumbers___operator_____Add__Sub__Mul__Div___",
+            "enabled": "enabled",
+            "name": "expressions :: [Integer] -> [Expr] expressions [] = [] expressions [n] = [Lit n] expressions ns = [ operator left right | i <- [1 .. length ns - 1] , let (leftNumbers, rightNumbers) = splitAt i ns , left <- expressions leftNumbers , right <- expressions rightNumbers , operator <- [Add, Sub, Mul, Div] ]",
+            "merged": false,
+            "keywords": [
+              "expressions :: [Integer] -> [Expr] expressions [] = [] expressions [n] = [Lit n] expressions ns = [ operator left right | i <- [1 .. length ns - 1] , let (leftNumbers, rightNumbers) = splitAt i ns , left <- expressions leftNumbers , right <- expressions rightNumbers , operator <- [Add, Sub, Mul, Div] ]"
+            ],
+            "eventId": "1"
+          }
+        ],
+        "keywords": [
+          "Use",
+          "splitAt :: Int -> [a] -> ([a], [a])",
+          "Exercise 2"
+        ],
+        "eventId": "11",
+        "originalParams": {
+          "expressions_____Integer______Expr__expressions_________expressions__n_____Lit_n__expressions_ns_____operator_left_right___i_____1____length_ns___1____let__leftNumbers__rightNumbers____splitAt_i_ns___left____expressions_leftNumbers___right____expressions_rightNumbers___operator_____Add__Sub__Mul__Div___": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Exercise 3",
+        "id": "Exercise_3",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [],
+        "keywords": [
+          "findExpression :: Integer -> [Integer] -> IO (Maybe Expr) findExpression target numbers = search (expressions numbers) where search :: [Expr] -> IO (Maybe Expr) search [] = pure Nothing search (expression : rest) = do result <- try (evaluate (eval expression)) :: IO (Either ArithException Integer) case result of Left DivideByZero -> search rest Left otherException -> throwIO otherException Right value | value == target -> pure (Just expression) | otherwise -> search rest",
+          "Exercise 3"
+        ],
+        "eventId": "12",
+        "originalParams": {}
+      },
+      {
+        "type": "child",
+        "name": "Lazy Evaluation",
+        "id": "Lazy_Evaluation",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_6",
+            "enabled": "enabled",
+            "name": "before add is called, 1+1, and 1+2 are evaluated",
+            "merged": false,
+            "keywords": [
+              "before add is called, 1+1, and 1+2 are evaluated"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "the_value_5_is_calculated_before_it_is_assigned_to__five_",
+            "enabled": "enabled",
+            "name": "the value 5 is calculated before it is assigned to ‘five’",
+            "merged": false,
+            "keywords": [
+              "the value 5 is calculated before it is assigned to ‘five’"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "the_same_for_the_next_call_to_add",
+            "enabled": "enabled",
+            "name": "the same for the next call to add",
+            "merged": false,
+            "keywords": [
+              "the same for the next call to add"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "C_as_many_other_languages__is_strict__This_means_that_all_the_arguments_are_fully_evaluated_before_the_function_call_is_made",
+            "enabled": "enabled",
+            "name": "C as many other languages, is strict. This means that all the arguments are fully evaluated before the function call is made",
+            "merged": false,
+            "keywords": [
+              "C as many other languages, is strict. This means that all the arguments are fully evaluated before the function call is made"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "Group_62",
+            "enabled": "enabled",
+            "name": "add :: Int -> Int -> Int add x y = x + y  main :: IO () main = do  let five = add (1 + 1) (1 + 2)  seven = add (1 + 2) (1 + 3)   putStrLn $ \"Five: \" ++ show five",
+            "merged": false,
+            "keywords": [
+              "Haskell on the other hand, by default is lazy",
+              "add :: Int -> Int -> Int add x y = x + y  main :: IO () main = do  let five = add (1 + 1) (1 + 2)  seven = add (1 + 2) (1 + 3)   putStrLn $ \"Five: \" ++ show five"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "Group_63",
+            "enabled": "enabled",
+            "name": "Instead of immediately computing 1+1, 1+2 the compiler will create a thunk (which is a promise) for those computations, and pass those thunks to add.",
+            "merged": false,
+            "keywords": [
+              "Instead of immediately computing 1+1, 1+2 the compiler will create a thunk (which is a promise) for those computations, and pass those thunks to add."
+            ],
+            "eventId": "6"
+          },
+          {
+            "type": "show",
+            "id": "Instead_of_actually_calling_add__five_is_a_thunk_representing_call_to_add_on_the_two_thunks_above",
+            "enabled": "enabled",
+            "name": "Instead of actually calling add, five is a thunk representing call to add on the two thunks above",
+            "merged": false,
+            "keywords": [
+              "Instead of actually calling add, five is a thunk representing call to add on the two thunks above"
+            ],
+            "eventId": "7"
+          },
+          {
+            "type": "show",
+            "id": "Same_for_seven",
+            "enabled": "enabled",
+            "name": "Same for seven",
+            "merged": false,
+            "keywords": [
+              "Same for seven"
+            ],
+            "eventId": "9"
+          },
+          {
+            "type": "show",
+            "id": "To_print_five__we_have_to_know_the_value__that_s_when_the_thunks_are_all_computed__seven_is_never_evaluated__it_remains_a_thunk",
+            "enabled": "enabled",
+            "name": "To print five, we have to know the value, that’s when the thunks are all computed. seven is never evaluated, it remains a thunk",
+            "merged": false,
+            "keywords": [
+              "To print five, we have to know the value, that’s when the thunks are all computed. seven is never evaluated, it remains a thunk"
+            ],
+            "eventId": "8"
+          }
+        ],
+        "keywords": [
+          "Consider the following C program",
+          "#include <stdio.h>  int add(int x, int y) {  return x + y; }  int main() {  int five = add(1 + 1, 1 + 2);  int seven = add(1 + 2, 1 + 3);   printf(\"Five: %d\\n\", five);  return 0; }",
+          "Lazy Evaluation"
+        ],
+        "eventId": "13",
+        "originalParams": {
+          "Group_6": {
+            "opacity": 1
+          },
+          "the_value_5_is_calculated_before_it_is_assigned_to__five_": {
+            "opacity": 1
+          },
+          "the_same_for_the_next_call_to_add": {
+            "opacity": 1
+          },
+          "C_as_many_other_languages__is_strict__This_means_that_all_the_arguments_are_fully_evaluated_before_the_function_call_is_made": {
+            "opacity": 1
+          },
+          "Group_62": {
+            "opacity": 1
+          },
+          "Group_63": {
+            "opacity": 1
+          },
+          "Instead_of_actually_calling_add__five_is_a_thunk_representing_call_to_add_on_the_two_thunks_above": {
+            "opacity": 1
+          },
+          "To_print_five__we_have_to_know_the_value__that_s_when_the_thunks_are_all_computed__seven_is_never_evaluated__it_remains_a_thunk": {
+            "opacity": 1
+          },
+          "Same_for_seven": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Bangs",
+        "id": "Bangs",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "But_it_also_has_some_disadvantages__Thunks_are_not_cheap_to_create__neither_in_time_or_space_Unclear_when_things_are_evaluated__too_many_thunks_etc",
+            "enabled": "enabled",
+            "name": "But it also has some disadvantages: Thunks are not cheap to create, neither in time or space Unclear when things are evaluated, too many thunks etc",
+            "merged": false,
+            "keywords": [
+              "But it also has some disadvantages: Thunks are not cheap to create, neither in time or space Unclear when things are evaluated, too many thunks etc"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_6",
+            "enabled": "enabled",
+            "name": "add :: Int -> Int -> Int add !x !y = x + y  main :: IO () main = do  let !five = add (1 + 1) (1 + 2)  !seven = add (1 + 2) (1 + 3)   putStrLn $ \"Five: \" ++ show five",
+            "merged": false,
+            "keywords": [
+              "Haskell can be forced to evaluate expressions by using bang ‘ ! ‘",
+              "add :: Int -> Int -> Int add !x !y = x + y  main :: IO () main = do  let !five = add (1 + 1) (1 + 2)  !seven = add (1 + 2) (1 + 3)   putStrLn $ \"Five: \" ++ show five"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "This_behaves_like_the_C_program__The___in_front_of_x_y_tells_the_compiler_that_it_needs_to_evaluate_x_y_before_the_call_to_add_is_made_",
+            "enabled": "enabled",
+            "name": "This behaves like the C program. The ! in front of x,y tells the compiler that it needs to evaluate x,y before the call to add is made.",
+            "merged": false,
+            "keywords": [
+              "This behaves like the C program. The ! in front of x,y tells the compiler that it needs to evaluate x,y before the call to add is made."
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Group_62",
+            "enabled": "enabled",
+            "name": "The bang is syntactic sugar for the seq function that we have already seen.",
+            "merged": false,
+            "keywords": [
+              "The bang is syntactic sugar for the seq function that we have already seen.",
+              "seq :: a -> b -> b",
+              "evaluate this before returning this"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "Group_63",
+            "enabled": "enabled",
+            "name": "add :: Int -> Int -> Int add x y =  let part1 = seq x part2  part2 = seq y answer  answer = x + y  in part1",
+            "merged": false,
+            "keywords": [
+              "The example on the left without the bangs looks like:",
+              "add :: Int -> Int -> Int add x y =  let part1 = seq x part2  part2 = seq y answer  answer = x + y  in part1",
+              "add x y = x `seq` y `seq` x + y",
+              "or"
+            ],
+            "eventId": "5"
+          }
+        ],
+        "keywords": [
+          "Laziness has many advantages: Conceptually simple code (think infinite lists) Saves unnecessary calculations (e.g. seven in previous example) etc",
+          "Bangs"
+        ],
+        "eventId": "14",
+        "originalParams": {
+          "But_it_also_has_some_disadvantages__Thunks_are_not_cheap_to_create__neither_in_time_or_space_Unclear_when_things_are_evaluated__too_many_thunks_etc": {
+            "opacity": 1
+          },
+          "Group_6": {
+            "opacity": 1
+          },
+          "This_behaves_like_the_C_program__The___in_front_of_x_y_tells_the_compiler_that_it_needs_to_evaluate_x_y_before_the_call_to_add_is_made_": {
+            "opacity": 1
+          },
+          "Group_62": {
+            "opacity": 1
+          },
+          "Group_63": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Tracing evaluation",
+        "id": "Tracing_evaluation",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_6",
+            "enabled": "enabled",
+            "name": "trace :: String → a → a",
+            "merged": false,
+            "keywords": [
+              "We could use",
+              "trace :: String → a → a"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_62",
+            "enabled": "enabled",
+            "name": "add :: Int -> Int -> Int add x y = x + y  main :: IO () main = do  let five = trace \"five\" (add (1 + 1) (1 + 2))  seven = trace \"seven\" (add (1 + 2) (1 + 3))   putStrLn $ \"Five: \" ++ show five",
+            "merged": false,
+            "keywords": [
+              "add :: Int -> Int -> Int add x y = x + y  main :: IO () main = do  let five = trace \"five\" (add (1 + 1) (1 + 2))  seven = trace \"seven\" (add (1 + 2) (1 + 3))   putStrLn $ \"Five: \" ++ show five",
+              "What does this print?"
+            ],
+            "eventId": "2"
+          }
+        ],
+        "keywords": [
+          "add :: Int -> Int -> Int add x y = x + y  main :: IO () main = do  let five = add (1 + 1) (1 + 2)  seven = add (1 + 2) (1 + 3)   putStrLn $ \"Five: \" ++ show five",
+          "add :: Int -> Int -> Int add !x !y = x + y  main :: IO () main = do  let !five = add (1 + 1) (1 + 2)  !seven = add (1 + 2) (1 + 3)   putStrLn $ \"Five: \" ++ show five",
+          "How to tell the difference?",
+          "Tracing evaluation"
+        ],
+        "eventId": "15",
+        "originalParams": {
+          "Group_6": {
+            "opacity": 1
+          },
+          "Group_62": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Tracing evaluation 2",
+        "id": "Tracing_evaluation_2",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_6",
+            "enabled": "enabled",
+            "name": "Whenever this value is evaluated, an error is thrown and the program crashes",
+            "merged": false,
+            "keywords": [
+              "We can also use undefined",
+              "Whenever this value is evaluated, an error is thrown and the program crashes",
+              "undefined :: HasCallStack => a"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "add____Int____Int____Int_add_x_y___x___y__main____IO____main___do__let_five___add__1___1___1___2___seven___add__1___2__undefined___putStrLn____Five_______show_five",
+            "enabled": "enabled",
+            "name": "add :: Int -> Int -> Int add x y = x + y  main :: IO () main = do  let five = add (1 + 1) (1 + 2)  seven = add (1 + 2) undefined   putStrLn $ \"Five: \" ++ show five",
+            "merged": false,
+            "keywords": [
+              "add :: Int -> Int -> Int add x y = x + y  main :: IO () main = do  let five = add (1 + 1) (1 + 2)  seven = add (1 + 2) undefined   putStrLn $ \"Five: \" ++ show five"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Group_7",
+            "enabled": "enabled",
+            "name": "works fine, but if we add a bang here it would crash",
+            "merged": false,
+            "keywords": [
+              "!",
+              "works fine, but if we add a bang here it would crash"
+            ],
+            "eventId": "3"
+          }
+        ],
+        "keywords": [
+          "add :: Int -> Int -> Int add x y = x + y  main :: IO () main = do  let !five = trace \"five\" (add (1 + 1) (1 + 2))  !seven = trace \"seven\" (add (1 + 2) (1 + 3))   putStrLn $ \"Five: \" ++ show five",
+          "What about this one?",
+          "Tracing evaluation 2"
+        ],
+        "eventId": "16",
+        "originalParams": {
+          "Group_6": {
+            "opacity": 1
+          },
+          "add____Int____Int____Int_add_x_y___x___y__main____IO____main___do__let_five___add__1___1___1___2___seven___add__1___2__undefined___putStrLn____Five_______show_five": {
+            "opacity": 1
+          },
+          "Group_7": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Weak Head Normal Form",
+        "id": "Weak_Head_Normal_Form",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_7",
+            "enabled": "enabled",
+            "name": "main = putStrLn $ Just undefined `seq` \"Hello World\"",
+            "merged": false,
+            "keywords": [
+              "What about this one?",
+              "main = putStrLn $ Just undefined `seq` \"Hello World\""
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "This_one_works_fine__The_reason_is__what_does_it_mean_to_evaluate___",
+            "enabled": "enabled",
+            "name": "This one works fine. The reason is “what does it mean to evaluate” ?",
+            "merged": false,
+            "keywords": [
+              "This one works fine. The reason is “what does it mean to evaluate” ?"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "In_Haskell__it_means_to_evaluate_to_Weak_Head_Normal_Form_which_means_unravel_only_one_layer_",
+            "enabled": "enabled",
+            "name": "In Haskell, it means to evaluate to Weak Head Normal Form which means unravel only one layer.",
+            "merged": false,
+            "keywords": [
+              "In Haskell, it means to evaluate to Weak Head Normal Form which means unravel only one layer."
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "Group_72",
+            "enabled": "enabled",
+            "name": "main = do  putStrLn $ error `seq` \"Hello\"  putStrLn $ (\\x -> undefined) `seq` \"World\"  putStrLn $ error \"foo\" `seq` \"Goodbye!\"",
+            "merged": false,
+            "keywords": [
+              "Another example:",
+              "main = do  putStrLn $ error `seq` \"Hello\"  putStrLn $ (\\x -> undefined) `seq` \"World\"  putStrLn $ error \"foo\" `seq` \"Goodbye!\""
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "To_evaluate_to_Normal_Form__we_would_have_to_use_deepseq_from_the_package_Control_DeepSeq",
+            "enabled": "enabled",
+            "name": "To evaluate to Normal Form, we would have to use deepseq from the package Control.DeepSeq",
+            "merged": false,
+            "keywords": [
+              "To evaluate to Normal Form, we would have to use deepseq from the package Control.DeepSeq"
+            ],
+            "eventId": "4"
+          }
+        ],
+        "keywords": [
+          "main = putStrLn $ undefined `seq` \"Hello World\"",
+          "Does this crash ?",
+          "Weak Head Normal Form"
+        ],
+        "eventId": "17",
+        "originalParams": {
+          "Group_7": {
+            "opacity": 1
+          },
+          "This_one_works_fine__The_reason_is__what_does_it_mean_to_evaluate___": {
+            "opacity": 1
+          },
+          "Group_72": {
+            "opacity": 1
+          },
+          "To_evaluate_to_Normal_Form__we_would_have_to_use_deepseq_from_the_package_Control_DeepSeq": {
+            "opacity": 1
+          },
+          "In_Haskell__it_means_to_evaluate_to_Weak_Head_Normal_Form_which_means_unravel_only_one_layer_": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Strict Data",
+        "id": "Strict_Data",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_7",
+            "enabled": "enabled",
+            "name": "There are some convenience functions, e.g.",
+            "merged": false,
+            "keywords": [
+              "There are some convenience functions, e.g.",
+              "($!) :: (a -> b) -> a -> b",
+              "which means evaluate before applying"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_72",
+            "enabled": "enabled",
+            "name": "which is the same, except it applies deepseq to evaluate to normal form.",
+            "merged": false,
+            "keywords": [
+              "and",
+              "($!!) :: (a -> b) -> a -> b",
+              "which is the same, except it applies deepseq to evaluate to normal form."
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Group_73",
+            "enabled": "enabled",
+            "name": "mysum :: [Int] -> Int mysum = foldl (+) 0  main :: IO () main = print $ mysum [1..1000000]",
+            "merged": false,
+            "keywords": [
+              "There are strict versions of many standard functions. For example, this program",
+              "uses 53 mb of memory",
+              "mysum :: [Int] -> Int mysum = foldl (+) 0  main :: IO () main = print $ mysum [1..1000000]"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "Group_8",
+            "enabled": "enabled",
+            "name": "the solution is to use",
+            "merged": false,
+            "keywords": [
+              "the solution is to use",
+              "foldl’",
+              "foldl",
+              "instead of"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Group_82",
+            "enabled": "enabled",
+            "name": "this is the common convention",
+            "merged": false,
+            "keywords": [
+              "this is the common convention"
+            ],
+            "eventId": "4"
+          }
+        ],
+        "keywords": [
+          "We can force the data to be strict with bang",
+          "data RunningTotal = RunningTotal  { sum :: !Int  , count :: !Int  }",
+          "Strict Data"
+        ],
+        "eventId": "18",
+        "originalParams": {
+          "Group_7": {
+            "opacity": 1
+          },
+          "Group_72": {
+            "opacity": 1
+          },
+          "Group_8": {
+            "opacity": 1
+          },
+          "Group_82": {
+            "opacity": 1
+          },
+          "Group_73": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "show",
+        "id": "Thank_you_",
+        "enabled": "enabled",
+        "name": "Thank you!",
+        "merged": false,
+        "keywords": [
+          "Thank you!"
+        ],
+        "eventId": "19"
+      }
+    ],
+    "keywords": [
+      "Lecture 9",
+      "Sorting • Running Time • Complexity",
+      "ECS713P: Functional Programming",
+      "Edon Kelmendi e.kelmendi@qmul.ac.uk",
+      "root"
+    ],
+    "eventId": "root",
+    "originalParams": {
+      "Thank_you_": {
+        "opacity": 1
+      }
+    }
+  },
+  "treeTimeLine": [],
+  "chronicleTimeLine": []
+}
